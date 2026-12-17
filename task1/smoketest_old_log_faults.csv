@@ -1,0 +1,6 @@
+fault,traces,permissive_flagged,permissive_avg_fitness,state_rule_flagged,state_rule_avg_fitness,rules_flagged
+clean,0,0,,0,,0
+F1 sale/cancel before creation (swap),0,0,,0,,0
+F2 creation removed,0,0,,0,,0
+F3 creation duplicated,0,0,,0,,0
+F4 end event duplicated,0,0,,0,,0

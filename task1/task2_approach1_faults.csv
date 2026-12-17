@@ -1,0 +1,6 @@
+fault,traces,permissive_flagged,permissive_avg_fitness,state_rule_flagged,state_rule_avg_fitness,rules_flagged
+clean,356,0,1.0,0,1.0,0
+F1 sale/cancel before creation (swap),356,0,1.0,356,0.5294,356
+F2 creation removed,356,0,1.0,356,0.0822,356
+F3 creation duplicated,356,0,1.0,0,1.0,356
+F4 end event duplicated,356,0,1.0,356,0.682,356

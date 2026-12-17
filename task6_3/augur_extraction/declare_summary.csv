@@ -1,0 +1,8 @@
+﻿constraint,constraint_type,description,cases,applicable,not_applicable,compliant,non_compliant,compliance_rate
+R1,event_positive_fields,A created order must have a strictly positive amount,1324,1115,209,1115,0,1.0
+R2,event_positive_fields,A filled order must have a strictly positive filled amount,1324,404,920,404,0,1.0
+R3,event_at_least_one_positive_fields,Cancellation must refund tokens or shares,1324,425,899,425,0,1.0
+R4,event_at_most_once,An order ID must have at most one OrderCreated event,1324,1115,209,1115,0,1.0
+R5,event_preceded_by,An observed fill must be preceded by creation of the same order,1324,324,1000,324,0,1.0
+R6,event_preceded_by,An observed cancellation must be preceded by creation of the same order,1324,288,1036,288,0,1.0
+GLOBAL,,All constraints,7944,3671,4273,3671,0,1.0

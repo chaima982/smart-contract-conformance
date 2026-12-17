@@ -1,0 +1,132 @@
+{
+ "csv": "auction_logs_long.csv",
+ "pm4py": "2.7.23.15",
+ "traces": 3874,
+ "multi_event_traces": 565,
+ "events": 4561,
+ "left_truncated_traces": 1682,
+ "variants_multi": {
+  "AuctionCreated>AuctionSuccessful": 254,
+  "AuctionCancelled>AuctionCreated": 131,
+  "AuctionCreated>AuctionCancelled": 51,
+  "AuctionSuccessful>AuctionCreated": 44,
+  "AuctionCancelled>AuctionCreated>AuctionSuccessful": 19,
+  "AuctionCreated>AuctionCancelled>AuctionCreated": 17,
+  "AuctionCreated>AuctionSuccessful>AuctionCreated": 15,
+  "AuctionCreated>AuctionCancelled>AuctionCreated>AuctionSuccessful": 6,
+  "AuctionCancelled>AuctionCreated>AuctionCancelled>AuctionCreated": 6,
+  "AuctionSuccessful>AuctionCreated>AuctionSuccessful": 5
+ },
+ "results": {
+  "permissive/all": {
+   "traces": 3874,
+   "fitting": 3874,
+   "avg_trace_fitness": 1.0,
+   "log_fitness": 0.9992,
+   "precision": 0.5577,
+   "F": 0.7158
+  },
+  "permissive/multi": {
+   "traces": 565,
+   "fitting": 565,
+   "avg_trace_fitness": 1.0,
+   "log_fitness": 0.9991,
+   "precision": 0.4458,
+   "F": 0.6166
+  },
+  "permissive/without_left_truncated": {
+   "traces": 2192,
+   "fitting": 2192,
+   "avg_trace_fitness": 1.0,
+   "log_fitness": 0.9992,
+   "precision": 0.2285,
+   "F": 0.372
+  },
+  "state_rule/all": {
+   "traces": 3874,
+   "fitting": 2192,
+   "avg_trace_fitness": 0.5944,
+   "log_fitness": 0.6312,
+   "precision": 0.3423,
+   "F": 0.4439
+  },
+  "state_rule/multi": {
+   "traces": 565,
+   "fitting": 356,
+   "avg_trace_fitness": 0.8263,
+   "log_fitness": 0.833,
+   "precision": 0.3661,
+   "F": 0.5086
+  },
+  "state_rule/without_left_truncated": {
+   "traces": 2192,
+   "fitting": 2192,
+   "avg_trace_fitness": 1.0,
+   "log_fitness": 0.9999,
+   "precision": 0.3476,
+   "F": 0.5158
+  },
+  "permissive/multi_shuffled": {
+   "seeds": "42-51",
+   "mean_avg_trace_fitness": 1.0,
+   "std": 0.0
+  },
+  "state_rule/multi_shuffled": {
+   "seeds": "42-51",
+   "mean_avg_trace_fitness": 0.7528,
+   "std": 0.0092
+  },
+  "empty_trace_on_permissive": {
+   "fitness": 0,
+   "cost": 1,
+   "visible_steps": 0
+  }
+ },
+ "fault_injection": [
+  {
+   "fault": "clean",
+   "traces": 356,
+   "permissive_flagged": 0,
+   "permissive_avg_fitness": 1.0,
+   "state_rule_flagged": 0,
+   "state_rule_avg_fitness": 1.0,
+   "rules_flagged": 0
+  },
+  {
+   "fault": "F1 sale/cancel before creation (swap)",
+   "traces": 356,
+   "permissive_flagged": 0,
+   "permissive_avg_fitness": 1.0,
+   "state_rule_flagged": 356,
+   "state_rule_avg_fitness": 0.5294,
+   "rules_flagged": 356
+  },
+  {
+   "fault": "F2 creation removed",
+   "traces": 356,
+   "permissive_flagged": 0,
+   "permissive_avg_fitness": 1.0,
+   "state_rule_flagged": 356,
+   "state_rule_avg_fitness": 0.0822,
+   "rules_flagged": 356
+  },
+  {
+   "fault": "F3 creation duplicated",
+   "traces": 356,
+   "permissive_flagged": 0,
+   "permissive_avg_fitness": 1.0,
+   "state_rule_flagged": 0,
+   "state_rule_avg_fitness": 1.0,
+   "rules_flagged": 356
+  },
+  {
+   "fault": "F4 end event duplicated",
+   "traces": 356,
+   "permissive_flagged": 0,
+   "permissive_avg_fitness": 1.0,
+   "state_rule_flagged": 356,
+   "state_rule_avg_fitness": 0.682,
+   "rules_flagged": 356
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+Observed activities: CompleteSetsSold, DisputeCrowdsourcerCompleted, DisputeCrowdsourcerContribution, DisputeCrowdsourcerCreated, FeeWindowCreated, FeeWindowRedeemed, InitialReportSubmitted, InitialReporterRedeemed, MarketCreated, MarketFinalized, OrderCanceled, OrderCreated, OrderFilled, TokensBurned, TokensMinted, TokensTransferred, TradingProceedsClaimed, UniverseCreated
+Decoded events: 9641
+Transactions in extraction: 7009
+Order events: 2025
+Distinct orders (orderId): 1324
+Events outside the order lifecycle (not evaluated here): 7616
+
+===== EXTRACTION QUALITY CHECK =====
+Status: CONSISTENT
+Raw logs: 9641 | decoded: 9641 | matching identifiers: 9641
+Raw not decoded: 0 | decoded without raw: 0 | raw/decoded duplicates: 0/0 | invalid identifiers: 0
+Decoded coverage against raw logs: 100.0%
+This comparison checks consistency between the two CSV files; it does not prove that the requested Ethereum block range is complete.
+
+===== REFERENCE LOG CONFORMANCE RESULTS =====
+constraint  cases  applicable  compliant  non_compliant  not_applicable compliance_rate
+        R1   1324        1115       1115              0             209          100.0%
+        R2   1324         404        404              0             920          100.0%
+        R3   1324         425        425              0             899          100.0%
+        R4   1324        1115       1115              0             209          100.0%
+        R5   1324         324        324              0            1000          100.0%
+        R6   1324         288        288              0            1036          100.0%
+    GLOBAL   7944        3671       3671              0            4273          100.0%
+
+===== DETECTED VIOLATIONS =====
+No violations found in the reference log.
+
+NOT APPLICABLE means the target event is absent from this order or a required preceding event is outside the extracted range.
+See the per-order CSV for the exact reason for each check.
+
+Overall compliance rate on applicable checks: 100.0% (3671/3671).
+These event consistency checks are not a PM4Py process-model alignment fitness calculation.
+
+Per-order results: <project>\experiments\task6_3\augur_extraction\declare_results.csv
+Constraint summary: <project>\experiments\task6_3\augur_extraction\declare_summary.csv
+Extraction quality report: <project>\experiments\task6_3\augur_extraction\extraction_quality.csv

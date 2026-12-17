@@ -1,0 +1,540 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" id="Definitions_1" targetNamespace="http://sol2bpmn/generated">
+  <bpmn:error id="Error_Revert" name="Revert" errorCode="REVERT"/>
+  <bpmn:collaboration id="Collaboration_1"><bpmn:participant id="Participant_1" name="SaleClockAuction" processRef="Process_1"/></bpmn:collaboration>
+  <bpmn:process id="Process_1" name="SaleClockAuction" isExecutable="false">
+    <bpmn:laneSet id="LaneSet_1">
+      <bpmn:lane id="Lane_1" name="constructor()"><bpmn:flowNodeRef>sta_1</bpmn:flowNodeRef><bpmn:flowNodeRef>tas_2</bpmn:flowNodeRef><bpmn:flowNodeRef>end_3</bpmn:flowNodeRef></bpmn:lane>
+      <bpmn:lane id="Lane_2" name="transferOwnership(address)"><bpmn:flowNodeRef>sta_4</bpmn:flowNodeRef><bpmn:flowNodeRef>xgw_5</bpmn:flowNodeRef><bpmn:flowNodeRef>rev_6</bpmn:flowNodeRef><bpmn:flowNodeRef>xgw_7</bpmn:flowNodeRef><bpmn:flowNodeRef>tas_8</bpmn:flowNodeRef><bpmn:flowNodeRef>xgw_9</bpmn:flowNodeRef><bpmn:flowNodeRef>end_10</bpmn:flowNodeRef></bpmn:lane>
+      <bpmn:lane id="Lane_3" name="pause()"><bpmn:flowNodeRef>sta_11</bpmn:flowNodeRef><bpmn:flowNodeRef>xgw_12</bpmn:flowNodeRef><bpmn:flowNodeRef>rev_13</bpmn:flowNodeRef><bpmn:flowNodeRef>xgw_14</bpmn:flowNodeRef><bpmn:flowNodeRef>rev_15</bpmn:flowNodeRef><bpmn:flowNodeRef>tas_16</bpmn:flowNodeRef><bpmn:flowNodeRef>tas_17</bpmn:flowNodeRef><bpmn:flowNodeRef>end_18</bpmn:flowNodeRef></bpmn:lane>
+      <bpmn:lane id="Lane_4" name="unpause()"><bpmn:flowNodeRef>sta_19</bpmn:flowNodeRef><bpmn:flowNodeRef>xgw_20</bpmn:flowNodeRef><bpmn:flowNodeRef>rev_21</bpmn:flowNodeRef><bpmn:flowNodeRef>xgw_22</bpmn:flowNodeRef><bpmn:flowNodeRef>rev_23</bpmn:flowNodeRef><bpmn:flowNodeRef>tas_24</bpmn:flowNodeRef><bpmn:flowNodeRef>tas_25</bpmn:flowNodeRef><bpmn:flowNodeRef>end_26</bpmn:flowNodeRef></bpmn:lane>
+      <bpmn:lane id="Lane_5" name="constructor(address, uint256)"><bpmn:flowNodeRef>sta_27</bpmn:flowNodeRef><bpmn:flowNodeRef>xgw_28</bpmn:flowNodeRef><bpmn:flowNodeRef>rev_29</bpmn:flowNodeRef><bpmn:flowNodeRef>end_30</bpmn:flowNodeRef></bpmn:lane>
+      <bpmn:lane id="Lane_6" name="withdrawBalance()"><bpmn:flowNodeRef>sta_31</bpmn:flowNodeRef><bpmn:flowNodeRef>tas_32</bpmn:flowNodeRef><bpmn:flowNodeRef>xgw_33</bpmn:flowNodeRef><bpmn:flowNodeRef>rev_34</bpmn:flowNodeRef><bpmn:flowNodeRef>sen_35</bpmn:flowNodeRef><bpmn:flowNodeRef>end_36</bpmn:flowNodeRef></bpmn:lane>
+      <bpmn:lane id="Lane_7" name="createAuction(uint256, uint256, uint256, uint256, address)"><bpmn:flowNodeRef>sta_37</bpmn:flowNodeRef><bpmn:flowNodeRef>xgw_38</bpmn:flowNodeRef><bpmn:flowNodeRef>rev_39</bpmn:flowNodeRef><bpmn:flowNodeRef>xgw_40</bpmn:flowNodeRef><bpmn:flowNodeRef>rev_41</bpmn:flowNodeRef><bpmn:flowNodeRef>xgw_42</bpmn:flowNodeRef><bpmn:flowNodeRef>rev_43</bpmn:flowNodeRef><bpmn:flowNodeRef>xgw_44</bpmn:flowNodeRef><bpmn:flowNodeRef>rev_45</bpmn:flowNodeRef><bpmn:flowNodeRef>ser_46</bpmn:flowNodeRef><bpmn:flowNodeRef>tas_47</bpmn:flowNodeRef><bpmn:flowNodeRef>xgw_48</bpmn:flowNodeRef><bpmn:flowNodeRef>rev_49</bpmn:flowNodeRef><bpmn:flowNodeRef>tas_50</bpmn:flowNodeRef><bpmn:flowNodeRef>tas_51</bpmn:flowNodeRef><bpmn:flowNodeRef>end_52</bpmn:flowNodeRef></bpmn:lane>
+      <bpmn:lane id="Lane_8" name="bid(uint256)"><bpmn:flowNodeRef>sta_53</bpmn:flowNodeRef><bpmn:flowNodeRef>tas_54</bpmn:flowNodeRef><bpmn:flowNodeRef>tas_55</bpmn:flowNodeRef><bpmn:flowNodeRef>xgw_56</bpmn:flowNodeRef><bpmn:flowNodeRef>rev_57</bpmn:flowNodeRef><bpmn:flowNodeRef>tas_58</bpmn:flowNodeRef><bpmn:flowNodeRef>xgw_59</bpmn:flowNodeRef><bpmn:flowNodeRef>tas_60</bpmn:flowNodeRef><bpmn:flowNodeRef>xgw_61</bpmn:flowNodeRef><bpmn:flowNodeRef>tas_62</bpmn:flowNodeRef><bpmn:flowNodeRef>xgw_63</bpmn:flowNodeRef><bpmn:flowNodeRef>rev_64</bpmn:flowNodeRef><bpmn:flowNodeRef>tas_65</bpmn:flowNodeRef><bpmn:flowNodeRef>tas_66</bpmn:flowNodeRef><bpmn:flowNodeRef>xgw_67</bpmn:flowNodeRef><bpmn:flowNodeRef>tas_68</bpmn:flowNodeRef><bpmn:flowNodeRef>tas_69</bpmn:flowNodeRef><bpmn:flowNodeRef>sen_70</bpmn:flowNodeRef><bpmn:flowNodeRef>xgw_71</bpmn:flowNodeRef><bpmn:flowNodeRef>tas_72</bpmn:flowNodeRef><bpmn:flowNodeRef>sen_73</bpmn:flowNodeRef><bpmn:flowNodeRef>tas_74</bpmn:flowNodeRef><bpmn:flowNodeRef>tas_75</bpmn:flowNodeRef><bpmn:flowNodeRef>ser_76</bpmn:flowNodeRef><bpmn:flowNodeRef>xgw_77</bpmn:flowNodeRef><bpmn:flowNodeRef>tas_78</bpmn:flowNodeRef><bpmn:flowNodeRef>tas_79</bpmn:flowNodeRef><bpmn:flowNodeRef>xgw_80</bpmn:flowNodeRef><bpmn:flowNodeRef>end_81</bpmn:flowNodeRef></bpmn:lane>
+      <bpmn:lane id="Lane_9" name="cancelAuction(uint256)"><bpmn:flowNodeRef>sta_82</bpmn:flowNodeRef><bpmn:flowNodeRef>tas_83</bpmn:flowNodeRef><bpmn:flowNodeRef>xgw_84</bpmn:flowNodeRef><bpmn:flowNodeRef>rev_85</bpmn:flowNodeRef><bpmn:flowNodeRef>tas_86</bpmn:flowNodeRef><bpmn:flowNodeRef>xgw_87</bpmn:flowNodeRef><bpmn:flowNodeRef>rev_88</bpmn:flowNodeRef><bpmn:flowNodeRef>tas_89</bpmn:flowNodeRef><bpmn:flowNodeRef>ser_90</bpmn:flowNodeRef><bpmn:flowNodeRef>tas_91</bpmn:flowNodeRef><bpmn:flowNodeRef>end_92</bpmn:flowNodeRef></bpmn:lane>
+      <bpmn:lane id="Lane_10" name="cancelAuctionWhenPaused(uint256)"><bpmn:flowNodeRef>sta_93</bpmn:flowNodeRef><bpmn:flowNodeRef>xgw_94</bpmn:flowNodeRef><bpmn:flowNodeRef>rev_95</bpmn:flowNodeRef><bpmn:flowNodeRef>xgw_96</bpmn:flowNodeRef><bpmn:flowNodeRef>rev_97</bpmn:flowNodeRef><bpmn:flowNodeRef>tas_98</bpmn:flowNodeRef><bpmn:flowNodeRef>xgw_99</bpmn:flowNodeRef><bpmn:flowNodeRef>rev_100</bpmn:flowNodeRef><bpmn:flowNodeRef>tas_101</bpmn:flowNodeRef><bpmn:flowNodeRef>ser_102</bpmn:flowNodeRef><bpmn:flowNodeRef>tas_103</bpmn:flowNodeRef><bpmn:flowNodeRef>end_104</bpmn:flowNodeRef></bpmn:lane>
+      <bpmn:lane id="Lane_11" name="getAuction(uint256)"><bpmn:flowNodeRef>sta_105</bpmn:flowNodeRef><bpmn:flowNodeRef>tas_106</bpmn:flowNodeRef><bpmn:flowNodeRef>xgw_107</bpmn:flowNodeRef><bpmn:flowNodeRef>rev_108</bpmn:flowNodeRef><bpmn:flowNodeRef>end_109</bpmn:flowNodeRef></bpmn:lane>
+      <bpmn:lane id="Lane_12" name="getCurrentPrice(uint256)"><bpmn:flowNodeRef>sta_110</bpmn:flowNodeRef><bpmn:flowNodeRef>tas_111</bpmn:flowNodeRef><bpmn:flowNodeRef>xgw_112</bpmn:flowNodeRef><bpmn:flowNodeRef>rev_113</bpmn:flowNodeRef><bpmn:flowNodeRef>tas_114</bpmn:flowNodeRef><bpmn:flowNodeRef>xgw_115</bpmn:flowNodeRef><bpmn:flowNodeRef>tas_116</bpmn:flowNodeRef><bpmn:flowNodeRef>xgw_117</bpmn:flowNodeRef><bpmn:flowNodeRef>xgw_118</bpmn:flowNodeRef><bpmn:flowNodeRef>tas_119</bpmn:flowNodeRef><bpmn:flowNodeRef>tas_120</bpmn:flowNodeRef><bpmn:flowNodeRef>tas_121</bpmn:flowNodeRef><bpmn:flowNodeRef>tas_122</bpmn:flowNodeRef><bpmn:flowNodeRef>tas_123</bpmn:flowNodeRef><bpmn:flowNodeRef>xgw_124</bpmn:flowNodeRef><bpmn:flowNodeRef>end_125</bpmn:flowNodeRef></bpmn:lane>
+      <bpmn:lane id="Lane_13" name="averageGen0SalePrice()"><bpmn:flowNodeRef>sta_126</bpmn:flowNodeRef><bpmn:flowNodeRef>tas_127</bpmn:flowNodeRef><bpmn:flowNodeRef>tas_128</bpmn:flowNodeRef><bpmn:flowNodeRef>end_129</bpmn:flowNodeRef></bpmn:lane>
+    </bpmn:laneSet>
+    <bpmn:startEvent id="sta_1" name="constructor()"><bpmn:outgoing>Flow_1</bpmn:outgoing></bpmn:startEvent>
+    <bpmn:task id="tas_2" name="owner = msg.sender"><bpmn:incoming>Flow_1</bpmn:incoming><bpmn:outgoing>Flow_2</bpmn:outgoing></bpmn:task>
+    <bpmn:endEvent id="end_3" name="Transaction réussie"><bpmn:incoming>Flow_2</bpmn:incoming></bpmn:endEvent>
+    <bpmn:sequenceFlow id="Flow_1" sourceRef="sta_1" targetRef="tas_2"/>
+    <bpmn:sequenceFlow id="Flow_2" sourceRef="tas_2" targetRef="end_3"/>
+    <bpmn:startEvent id="sta_4" name="transferOwnership(address)"><bpmn:outgoing>Flow_3</bpmn:outgoing></bpmn:startEvent>
+    <bpmn:exclusiveGateway id="xgw_5" name="onlyOwner : msg.sender == owner"><bpmn:incoming>Flow_3</bpmn:incoming><bpmn:outgoing>Flow_4</bpmn:outgoing><bpmn:outgoing>Flow_5</bpmn:outgoing></bpmn:exclusiveGateway>
+    <bpmn:endEvent id="rev_6" name="Revert (onlyOwner)"><bpmn:incoming>Flow_4</bpmn:incoming><bpmn:errorEventDefinition errorRef="Error_Revert"/></bpmn:endEvent>
+    <bpmn:exclusiveGateway id="xgw_7" name="newOwner != address(0)"><bpmn:incoming>Flow_5</bpmn:incoming><bpmn:outgoing>Flow_6</bpmn:outgoing><bpmn:outgoing>Flow_8</bpmn:outgoing></bpmn:exclusiveGateway>
+    <bpmn:task id="tas_8" name="owner = newOwner"><bpmn:incoming>Flow_6</bpmn:incoming><bpmn:outgoing>Flow_7</bpmn:outgoing></bpmn:task>
+    <bpmn:exclusiveGateway id="xgw_9" name=""><bpmn:incoming>Flow_7</bpmn:incoming><bpmn:incoming>Flow_8</bpmn:incoming><bpmn:outgoing>Flow_9</bpmn:outgoing></bpmn:exclusiveGateway>
+    <bpmn:endEvent id="end_10" name="Transaction réussie"><bpmn:incoming>Flow_9</bpmn:incoming></bpmn:endEvent>
+    <bpmn:sequenceFlow id="Flow_3" sourceRef="sta_4" targetRef="xgw_5"/>
+    <bpmn:sequenceFlow id="Flow_4" sourceRef="xgw_5" targetRef="rev_6" name="Non"/>
+    <bpmn:sequenceFlow id="Flow_5" sourceRef="xgw_5" targetRef="xgw_7" name="Oui"/>
+    <bpmn:sequenceFlow id="Flow_6" sourceRef="xgw_7" targetRef="tas_8" name="Oui"/>
+    <bpmn:sequenceFlow id="Flow_7" sourceRef="tas_8" targetRef="xgw_9"/>
+    <bpmn:sequenceFlow id="Flow_8" sourceRef="xgw_7" targetRef="xgw_9" name="Non"/>
+    <bpmn:sequenceFlow id="Flow_9" sourceRef="xgw_9" targetRef="end_10"/>
+    <bpmn:startEvent id="sta_11" name="pause()"><bpmn:outgoing>Flow_10</bpmn:outgoing></bpmn:startEvent>
+    <bpmn:exclusiveGateway id="xgw_12" name="onlyOwner : msg.sender == owner"><bpmn:incoming>Flow_10</bpmn:incoming><bpmn:outgoing>Flow_11</bpmn:outgoing><bpmn:outgoing>Flow_12</bpmn:outgoing></bpmn:exclusiveGateway>
+    <bpmn:endEvent id="rev_13" name="Revert (onlyOwner)"><bpmn:incoming>Flow_11</bpmn:incoming><bpmn:errorEventDefinition errorRef="Error_Revert"/></bpmn:endEvent>
+    <bpmn:exclusiveGateway id="xgw_14" name="whenNotPaused : !paused"><bpmn:incoming>Flow_12</bpmn:incoming><bpmn:outgoing>Flow_13</bpmn:outgoing><bpmn:outgoing>Flow_14</bpmn:outgoing></bpmn:exclusiveGateway>
+    <bpmn:endEvent id="rev_15" name="Revert (whenNotPaused)"><bpmn:incoming>Flow_13</bpmn:incoming><bpmn:errorEventDefinition errorRef="Error_Revert"/></bpmn:endEvent>
+    <bpmn:task id="tas_16" name="paused = true"><bpmn:incoming>Flow_14</bpmn:incoming><bpmn:outgoing>Flow_15</bpmn:outgoing></bpmn:task>
+    <bpmn:task id="tas_17" name="Pause()"><bpmn:incoming>Flow_15</bpmn:incoming><bpmn:outgoing>Flow_16</bpmn:outgoing></bpmn:task>
+    <bpmn:endEvent id="end_18" name="return true"><bpmn:incoming>Flow_16</bpmn:incoming></bpmn:endEvent>
+    <bpmn:sequenceFlow id="Flow_10" sourceRef="sta_11" targetRef="xgw_12"/>
+    <bpmn:sequenceFlow id="Flow_11" sourceRef="xgw_12" targetRef="rev_13" name="Non"/>
+    <bpmn:sequenceFlow id="Flow_12" sourceRef="xgw_12" targetRef="xgw_14" name="Oui"/>
+    <bpmn:sequenceFlow id="Flow_13" sourceRef="xgw_14" targetRef="rev_15" name="Non"/>
+    <bpmn:sequenceFlow id="Flow_14" sourceRef="xgw_14" targetRef="tas_16" name="Oui"/>
+    <bpmn:sequenceFlow id="Flow_15" sourceRef="tas_16" targetRef="tas_17"/>
+    <bpmn:sequenceFlow id="Flow_16" sourceRef="tas_17" targetRef="end_18"/>
+    <bpmn:startEvent id="sta_19" name="unpause()"><bpmn:outgoing>Flow_17</bpmn:outgoing></bpmn:startEvent>
+    <bpmn:exclusiveGateway id="xgw_20" name="onlyOwner : msg.sender == owner"><bpmn:incoming>Flow_17</bpmn:incoming><bpmn:outgoing>Flow_18</bpmn:outgoing><bpmn:outgoing>Flow_19</bpmn:outgoing></bpmn:exclusiveGateway>
+    <bpmn:endEvent id="rev_21" name="Revert (onlyOwner)"><bpmn:incoming>Flow_18</bpmn:incoming><bpmn:errorEventDefinition errorRef="Error_Revert"/></bpmn:endEvent>
+    <bpmn:exclusiveGateway id="xgw_22" name="whenPaused : paused"><bpmn:incoming>Flow_19</bpmn:incoming><bpmn:outgoing>Flow_20</bpmn:outgoing><bpmn:outgoing>Flow_21</bpmn:outgoing></bpmn:exclusiveGateway>
+    <bpmn:endEvent id="rev_23" name="Revert (whenPaused)"><bpmn:incoming>Flow_20</bpmn:incoming><bpmn:errorEventDefinition errorRef="Error_Revert"/></bpmn:endEvent>
+    <bpmn:task id="tas_24" name="paused = false"><bpmn:incoming>Flow_21</bpmn:incoming><bpmn:outgoing>Flow_22</bpmn:outgoing></bpmn:task>
+    <bpmn:task id="tas_25" name="Unpause()"><bpmn:incoming>Flow_22</bpmn:incoming><bpmn:outgoing>Flow_23</bpmn:outgoing></bpmn:task>
+    <bpmn:endEvent id="end_26" name="return true"><bpmn:incoming>Flow_23</bpmn:incoming></bpmn:endEvent>
+    <bpmn:sequenceFlow id="Flow_17" sourceRef="sta_19" targetRef="xgw_20"/>
+    <bpmn:sequenceFlow id="Flow_18" sourceRef="xgw_20" targetRef="rev_21" name="Non"/>
+    <bpmn:sequenceFlow id="Flow_19" sourceRef="xgw_20" targetRef="xgw_22" name="Oui"/>
+    <bpmn:sequenceFlow id="Flow_20" sourceRef="xgw_22" targetRef="rev_23" name="Non"/>
+    <bpmn:sequenceFlow id="Flow_21" sourceRef="xgw_22" targetRef="tas_24" name="Oui"/>
+    <bpmn:sequenceFlow id="Flow_22" sourceRef="tas_24" targetRef="tas_25"/>
+    <bpmn:sequenceFlow id="Flow_23" sourceRef="tas_25" targetRef="end_26"/>
+    <bpmn:startEvent id="sta_27" name="constructor(address, uint256)"><bpmn:outgoing>Flow_24</bpmn:outgoing></bpmn:startEvent>
+    <bpmn:exclusiveGateway id="xgw_28" name="Modifier ClockAuction(_nftAddr, _cut)"><bpmn:incoming>Flow_24</bpmn:incoming><bpmn:outgoing>Flow_25</bpmn:outgoing><bpmn:outgoing>Flow_26</bpmn:outgoing></bpmn:exclusiveGateway>
+    <bpmn:endEvent id="rev_29" name="Revert (ClockAuction)"><bpmn:incoming>Flow_25</bpmn:incoming><bpmn:errorEventDefinition errorRef="Error_Revert"/></bpmn:endEvent>
+    <bpmn:endEvent id="end_30" name="Transaction réussie"><bpmn:incoming>Flow_26</bpmn:incoming></bpmn:endEvent>
+    <bpmn:sequenceFlow id="Flow_24" sourceRef="sta_27" targetRef="xgw_28"/>
+    <bpmn:sequenceFlow id="Flow_25" sourceRef="xgw_28" targetRef="rev_29" name="Non"/>
+    <bpmn:sequenceFlow id="Flow_26" sourceRef="xgw_28" targetRef="end_30" name="Oui"/>
+    <bpmn:startEvent id="sta_31" name="withdrawBalance()"><bpmn:outgoing>Flow_27</bpmn:outgoing></bpmn:startEvent>
+    <bpmn:task id="tas_32" name="address nftAddress = address(nonFungibleContract)"><bpmn:incoming>Flow_27</bpmn:incoming><bpmn:outgoing>Flow_28</bpmn:outgoing></bpmn:task>
+    <bpmn:exclusiveGateway id="xgw_33" name="msg.sender == owner || msg.sender == nftAddress"><bpmn:incoming>Flow_28</bpmn:incoming><bpmn:outgoing>Flow_29</bpmn:outgoing><bpmn:outgoing>Flow_30</bpmn:outgoing></bpmn:exclusiveGateway>
+    <bpmn:endEvent id="rev_34" name="Revert"><bpmn:incoming>Flow_29</bpmn:incoming><bpmn:errorEventDefinition errorRef="Error_Revert"/></bpmn:endEvent>
+    <bpmn:sendTask id="sen_35" name="Envoyer des ETH : bool res = nftAddress.send(this.balance)"><bpmn:incoming>Flow_30</bpmn:incoming><bpmn:outgoing>Flow_31</bpmn:outgoing></bpmn:sendTask>
+    <bpmn:endEvent id="end_36" name="Transaction réussie"><bpmn:incoming>Flow_31</bpmn:incoming></bpmn:endEvent>
+    <bpmn:sequenceFlow id="Flow_27" sourceRef="sta_31" targetRef="tas_32"/>
+    <bpmn:sequenceFlow id="Flow_28" sourceRef="tas_32" targetRef="xgw_33"/>
+    <bpmn:sequenceFlow id="Flow_29" sourceRef="xgw_33" targetRef="rev_34" name="Non"/>
+    <bpmn:sequenceFlow id="Flow_30" sourceRef="xgw_33" targetRef="sen_35" name="Oui"/>
+    <bpmn:sequenceFlow id="Flow_31" sourceRef="sen_35" targetRef="end_36"/>
+    <bpmn:startEvent id="sta_37" name="createAuction(uint256, uint256, uint256, uint256, address)"><bpmn:outgoing>Flow_32</bpmn:outgoing></bpmn:startEvent>
+    <bpmn:exclusiveGateway id="xgw_38" name="_startingPrice == uint256(uint128(_startingPrice))"><bpmn:incoming>Flow_32</bpmn:incoming><bpmn:outgoing>Flow_33</bpmn:outgoing><bpmn:outgoing>Flow_34</bpmn:outgoing></bpmn:exclusiveGateway>
+    <bpmn:endEvent id="rev_39" name="Revert"><bpmn:incoming>Flow_33</bpmn:incoming><bpmn:errorEventDefinition errorRef="Error_Revert"/></bpmn:endEvent>
+    <bpmn:exclusiveGateway id="xgw_40" name="_endingPrice == uint256(uint128(_endingPrice))"><bpmn:incoming>Flow_34</bpmn:incoming><bpmn:outgoing>Flow_35</bpmn:outgoing><bpmn:outgoing>Flow_36</bpmn:outgoing></bpmn:exclusiveGateway>
+    <bpmn:endEvent id="rev_41" name="Revert"><bpmn:incoming>Flow_35</bpmn:incoming><bpmn:errorEventDefinition errorRef="Error_Revert"/></bpmn:endEvent>
+    <bpmn:exclusiveGateway id="xgw_42" name="_duration == uint256(uint64(_duration))"><bpmn:incoming>Flow_36</bpmn:incoming><bpmn:outgoing>Flow_37</bpmn:outgoing><bpmn:outgoing>Flow_38</bpmn:outgoing></bpmn:exclusiveGateway>
+    <bpmn:endEvent id="rev_43" name="Revert"><bpmn:incoming>Flow_37</bpmn:incoming><bpmn:errorEventDefinition errorRef="Error_Revert"/></bpmn:endEvent>
+    <bpmn:exclusiveGateway id="xgw_44" name="msg.sender == address(nonFungibleContract)"><bpmn:incoming>Flow_38</bpmn:incoming><bpmn:outgoing>Flow_39</bpmn:outgoing><bpmn:outgoing>Flow_40</bpmn:outgoing></bpmn:exclusiveGateway>
+    <bpmn:endEvent id="rev_45" name="Revert"><bpmn:incoming>Flow_39</bpmn:incoming><bpmn:errorEventDefinition errorRef="Error_Revert"/></bpmn:endEvent>
+    <bpmn:serviceTask id="ser_46" name="[_escrow] nonFungibleContract.transferFrom(_owner, this, _tokenId)"><bpmn:incoming>Flow_40</bpmn:incoming><bpmn:outgoing>Flow_41</bpmn:outgoing></bpmn:serviceTask>
+    <bpmn:task id="tas_47" name="Auction memory auction = Auction( _seller, uint128(_startingPrice), uint128(_endingPric…"><bpmn:incoming>Flow_41</bpmn:incoming><bpmn:outgoing>Flow_42</bpmn:outgoing></bpmn:task>
+    <bpmn:exclusiveGateway id="xgw_48" name="[_addAuction] _auction.duration &gt;= 1 minutes"><bpmn:incoming>Flow_42</bpmn:incoming><bpmn:outgoing>Flow_43</bpmn:outgoing><bpmn:outgoing>Flow_44</bpmn:outgoing></bpmn:exclusiveGateway>
+    <bpmn:endEvent id="rev_49" name="Revert"><bpmn:incoming>Flow_43</bpmn:incoming><bpmn:errorEventDefinition errorRef="Error_Revert"/></bpmn:endEvent>
+    <bpmn:task id="tas_50" name="[_addAuction] tokenIdToAuction[_tokenId] = _auction"><bpmn:incoming>Flow_44</bpmn:incoming><bpmn:outgoing>Flow_45</bpmn:outgoing></bpmn:task>
+    <bpmn:task id="tas_51" name="[_addAuction] AuctionCreated( uint256(_tokenId), uint256(_auction.startingPrice), uint2…"><bpmn:incoming>Flow_45</bpmn:incoming><bpmn:outgoing>Flow_46</bpmn:outgoing></bpmn:task>
+    <bpmn:endEvent id="end_52" name="Transaction réussie"><bpmn:incoming>Flow_46</bpmn:incoming></bpmn:endEvent>
+    <bpmn:sequenceFlow id="Flow_32" sourceRef="sta_37" targetRef="xgw_38"/>
+    <bpmn:sequenceFlow id="Flow_33" sourceRef="xgw_38" targetRef="rev_39" name="Non"/>
+    <bpmn:sequenceFlow id="Flow_34" sourceRef="xgw_38" targetRef="xgw_40" name="Oui"/>
+    <bpmn:sequenceFlow id="Flow_35" sourceRef="xgw_40" targetRef="rev_41" name="Non"/>
+    <bpmn:sequenceFlow id="Flow_36" sourceRef="xgw_40" targetRef="xgw_42" name="Oui"/>
+    <bpmn:sequenceFlow id="Flow_37" sourceRef="xgw_42" targetRef="rev_43" name="Non"/>
+    <bpmn:sequenceFlow id="Flow_38" sourceRef="xgw_42" targetRef="xgw_44" name="Oui"/>
+    <bpmn:sequenceFlow id="Flow_39" sourceRef="xgw_44" targetRef="rev_45" name="Non"/>
+    <bpmn:sequenceFlow id="Flow_40" sourceRef="xgw_44" targetRef="ser_46" name="Oui"/>
+    <bpmn:sequenceFlow id="Flow_41" sourceRef="ser_46" targetRef="tas_47"/>
+    <bpmn:sequenceFlow id="Flow_42" sourceRef="tas_47" targetRef="xgw_48"/>
+    <bpmn:sequenceFlow id="Flow_43" sourceRef="xgw_48" targetRef="rev_49" name="Non"/>
+    <bpmn:sequenceFlow id="Flow_44" sourceRef="xgw_48" targetRef="tas_50" name="Oui"/>
+    <bpmn:sequenceFlow id="Flow_45" sourceRef="tas_50" targetRef="tas_51"/>
+    <bpmn:sequenceFlow id="Flow_46" sourceRef="tas_51" targetRef="end_52"/>
+    <bpmn:startEvent id="sta_53" name="bid(uint256) [payable]"><bpmn:outgoing>Flow_47</bpmn:outgoing></bpmn:startEvent>
+    <bpmn:task id="tas_54" name="address seller = tokenIdToAuction[_tokenId].seller"><bpmn:incoming>Flow_47</bpmn:incoming><bpmn:outgoing>Flow_48</bpmn:outgoing></bpmn:task>
+    <bpmn:task id="tas_55" name="[_bid] Auction storage auction = tokenIdToAuction[_tokenId]"><bpmn:incoming>Flow_48</bpmn:incoming><bpmn:outgoing>Flow_49</bpmn:outgoing></bpmn:task>
+    <bpmn:exclusiveGateway id="xgw_56" name="[_bid] _isOnAuction(auction)"><bpmn:incoming>Flow_49</bpmn:incoming><bpmn:outgoing>Flow_50</bpmn:outgoing><bpmn:outgoing>Flow_51</bpmn:outgoing></bpmn:exclusiveGateway>
+    <bpmn:endEvent id="rev_57" name="Revert"><bpmn:incoming>Flow_50</bpmn:incoming><bpmn:errorEventDefinition errorRef="Error_Revert"/></bpmn:endEvent>
+    <bpmn:task id="tas_58" name="[_currentPrice] uint256 secondsPassed = 0"><bpmn:incoming>Flow_51</bpmn:incoming><bpmn:outgoing>Flow_52</bpmn:outgoing></bpmn:task>
+    <bpmn:exclusiveGateway id="xgw_59" name="[_currentPrice] now &gt; _auction.startedAt"><bpmn:incoming>Flow_52</bpmn:incoming><bpmn:outgoing>Flow_53</bpmn:outgoing><bpmn:outgoing>Flow_55</bpmn:outgoing></bpmn:exclusiveGateway>
+    <bpmn:task id="tas_60" name="[_currentPrice] secondsPassed = now - _auction.startedAt"><bpmn:incoming>Flow_53</bpmn:incoming><bpmn:outgoing>Flow_54</bpmn:outgoing></bpmn:task>
+    <bpmn:exclusiveGateway id="xgw_61" name=""><bpmn:incoming>Flow_54</bpmn:incoming><bpmn:incoming>Flow_55</bpmn:incoming><bpmn:outgoing>Flow_56</bpmn:outgoing></bpmn:exclusiveGateway>
+    <bpmn:task id="tas_62" name="[_currentPrice] return _computeCurrentPrice( _auction.startingPrice, _auction.endingPri…"><bpmn:incoming>Flow_56</bpmn:incoming><bpmn:outgoing>Flow_57</bpmn:outgoing></bpmn:task>
+    <bpmn:exclusiveGateway id="xgw_63" name="[_bid] _bidAmount &gt;= price"><bpmn:incoming>Flow_57</bpmn:incoming><bpmn:outgoing>Flow_58</bpmn:outgoing><bpmn:outgoing>Flow_59</bpmn:outgoing></bpmn:exclusiveGateway>
+    <bpmn:endEvent id="rev_64" name="Revert"><bpmn:incoming>Flow_58</bpmn:incoming><bpmn:errorEventDefinition errorRef="Error_Revert"/></bpmn:endEvent>
+    <bpmn:task id="tas_65" name="[_bid] address seller = auction.seller"><bpmn:incoming>Flow_59</bpmn:incoming><bpmn:outgoing>Flow_60</bpmn:outgoing></bpmn:task>
+    <bpmn:task id="tas_66" name="[_removeAuction] delete tokenIdToAuction[_tokenId]"><bpmn:incoming>Flow_60</bpmn:incoming><bpmn:outgoing>Flow_61</bpmn:outgoing></bpmn:task>
+    <bpmn:exclusiveGateway id="xgw_67" name="[_bid] price &gt; 0"><bpmn:incoming>Flow_61</bpmn:incoming><bpmn:outgoing>Flow_62</bpmn:outgoing><bpmn:outgoing>Flow_66</bpmn:outgoing></bpmn:exclusiveGateway>
+    <bpmn:task id="tas_68" name="[_computeCut] return _price * ownerCut / 10000"><bpmn:incoming>Flow_62</bpmn:incoming><bpmn:outgoing>Flow_63</bpmn:outgoing></bpmn:task>
+    <bpmn:task id="tas_69" name="[_bid] uint256 sellerProceeds = price - auctioneerCut"><bpmn:incoming>Flow_63</bpmn:incoming><bpmn:outgoing>Flow_64</bpmn:outgoing></bpmn:task>
+    <bpmn:sendTask id="sen_70" name="[_bid] Envoyer des ETH : seller.transfer(sellerProceeds)"><bpmn:incoming>Flow_64</bpmn:incoming><bpmn:outgoing>Flow_65</bpmn:outgoing></bpmn:sendTask>
+    <bpmn:exclusiveGateway id="xgw_71" name=""><bpmn:incoming>Flow_65</bpmn:incoming><bpmn:incoming>Flow_66</bpmn:incoming><bpmn:outgoing>Flow_67</bpmn:outgoing></bpmn:exclusiveGateway>
+    <bpmn:task id="tas_72" name="[_bid] uint256 bidExcess = _bidAmount - price"><bpmn:incoming>Flow_67</bpmn:incoming><bpmn:outgoing>Flow_68</bpmn:outgoing></bpmn:task>
+    <bpmn:sendTask id="sen_73" name="[_bid] Envoyer des ETH : msg.sender.transfer(bidExcess)"><bpmn:incoming>Flow_68</bpmn:incoming><bpmn:outgoing>Flow_69</bpmn:outgoing></bpmn:sendTask>
+    <bpmn:task id="tas_74" name="[_bid] AuctionSuccessful(_tokenId, price, msg.sender)"><bpmn:incoming>Flow_69</bpmn:incoming><bpmn:outgoing>Flow_70</bpmn:outgoing></bpmn:task>
+    <bpmn:task id="tas_75" name="[_bid] return price"><bpmn:incoming>Flow_70</bpmn:incoming><bpmn:outgoing>Flow_71</bpmn:outgoing></bpmn:task>
+    <bpmn:serviceTask id="ser_76" name="[_transfer] nonFungibleContract.transfer(_receiver, _tokenId)"><bpmn:incoming>Flow_71</bpmn:incoming><bpmn:outgoing>Flow_72</bpmn:outgoing></bpmn:serviceTask>
+    <bpmn:exclusiveGateway id="xgw_77" name="seller == address(nonFungibleContract)"><bpmn:incoming>Flow_72</bpmn:incoming><bpmn:outgoing>Flow_73</bpmn:outgoing><bpmn:outgoing>Flow_76</bpmn:outgoing></bpmn:exclusiveGateway>
+    <bpmn:task id="tas_78" name="lastGen0SalePrices[gen0SaleCount % 5] = price"><bpmn:incoming>Flow_73</bpmn:incoming><bpmn:outgoing>Flow_74</bpmn:outgoing></bpmn:task>
+    <bpmn:task id="tas_79" name="gen0SaleCount++"><bpmn:incoming>Flow_74</bpmn:incoming><bpmn:outgoing>Flow_75</bpmn:outgoing></bpmn:task>
+    <bpmn:exclusiveGateway id="xgw_80" name=""><bpmn:incoming>Flow_75</bpmn:incoming><bpmn:incoming>Flow_76</bpmn:incoming><bpmn:outgoing>Flow_77</bpmn:outgoing></bpmn:exclusiveGateway>
+    <bpmn:endEvent id="end_81" name="Transaction réussie"><bpmn:incoming>Flow_77</bpmn:incoming></bpmn:endEvent>
+    <bpmn:sequenceFlow id="Flow_47" sourceRef="sta_53" targetRef="tas_54"/>
+    <bpmn:sequenceFlow id="Flow_48" sourceRef="tas_54" targetRef="tas_55"/>
+    <bpmn:sequenceFlow id="Flow_49" sourceRef="tas_55" targetRef="xgw_56"/>
+    <bpmn:sequenceFlow id="Flow_50" sourceRef="xgw_56" targetRef="rev_57" name="Non"/>
+    <bpmn:sequenceFlow id="Flow_51" sourceRef="xgw_56" targetRef="tas_58" name="Oui"/>
+    <bpmn:sequenceFlow id="Flow_52" sourceRef="tas_58" targetRef="xgw_59"/>
+    <bpmn:sequenceFlow id="Flow_53" sourceRef="xgw_59" targetRef="tas_60" name="Oui"/>
+    <bpmn:sequenceFlow id="Flow_54" sourceRef="tas_60" targetRef="xgw_61"/>
+    <bpmn:sequenceFlow id="Flow_55" sourceRef="xgw_59" targetRef="xgw_61" name="Non"/>
+    <bpmn:sequenceFlow id="Flow_56" sourceRef="xgw_61" targetRef="tas_62"/>
+    <bpmn:sequenceFlow id="Flow_57" sourceRef="tas_62" targetRef="xgw_63"/>
+    <bpmn:sequenceFlow id="Flow_58" sourceRef="xgw_63" targetRef="rev_64" name="Non"/>
+    <bpmn:sequenceFlow id="Flow_59" sourceRef="xgw_63" targetRef="tas_65" name="Oui"/>
+    <bpmn:sequenceFlow id="Flow_60" sourceRef="tas_65" targetRef="tas_66"/>
+    <bpmn:sequenceFlow id="Flow_61" sourceRef="tas_66" targetRef="xgw_67"/>
+    <bpmn:sequenceFlow id="Flow_62" sourceRef="xgw_67" targetRef="tas_68" name="Oui"/>
+    <bpmn:sequenceFlow id="Flow_63" sourceRef="tas_68" targetRef="tas_69"/>
+    <bpmn:sequenceFlow id="Flow_64" sourceRef="tas_69" targetRef="sen_70"/>
+    <bpmn:sequenceFlow id="Flow_65" sourceRef="sen_70" targetRef="xgw_71"/>
+    <bpmn:sequenceFlow id="Flow_66" sourceRef="xgw_67" targetRef="xgw_71" name="Non"/>
+    <bpmn:sequenceFlow id="Flow_67" sourceRef="xgw_71" targetRef="tas_72"/>
+    <bpmn:sequenceFlow id="Flow_68" sourceRef="tas_72" targetRef="sen_73"/>
+    <bpmn:sequenceFlow id="Flow_69" sourceRef="sen_73" targetRef="tas_74"/>
+    <bpmn:sequenceFlow id="Flow_70" sourceRef="tas_74" targetRef="tas_75"/>
+    <bpmn:sequenceFlow id="Flow_71" sourceRef="tas_75" targetRef="ser_76"/>
+    <bpmn:sequenceFlow id="Flow_72" sourceRef="ser_76" targetRef="xgw_77"/>
+    <bpmn:sequenceFlow id="Flow_73" sourceRef="xgw_77" targetRef="tas_78" name="Oui"/>
+    <bpmn:sequenceFlow id="Flow_74" sourceRef="tas_78" targetRef="tas_79"/>
+    <bpmn:sequenceFlow id="Flow_75" sourceRef="tas_79" targetRef="xgw_80"/>
+    <bpmn:sequenceFlow id="Flow_76" sourceRef="xgw_77" targetRef="xgw_80" name="Non"/>
+    <bpmn:sequenceFlow id="Flow_77" sourceRef="xgw_80" targetRef="end_81"/>
+    <bpmn:startEvent id="sta_82" name="cancelAuction(uint256)"><bpmn:outgoing>Flow_78</bpmn:outgoing></bpmn:startEvent>
+    <bpmn:task id="tas_83" name="Auction storage auction = tokenIdToAuction[_tokenId]"><bpmn:incoming>Flow_78</bpmn:incoming><bpmn:outgoing>Flow_79</bpmn:outgoing></bpmn:task>
+    <bpmn:exclusiveGateway id="xgw_84" name="_isOnAuction(auction)"><bpmn:incoming>Flow_79</bpmn:incoming><bpmn:outgoing>Flow_80</bpmn:outgoing><bpmn:outgoing>Flow_81</bpmn:outgoing></bpmn:exclusiveGateway>
+    <bpmn:endEvent id="rev_85" name="Revert"><bpmn:incoming>Flow_80</bpmn:incoming><bpmn:errorEventDefinition errorRef="Error_Revert"/></bpmn:endEvent>
+    <bpmn:task id="tas_86" name="address seller = auction.seller"><bpmn:incoming>Flow_81</bpmn:incoming><bpmn:outgoing>Flow_82</bpmn:outgoing></bpmn:task>
+    <bpmn:exclusiveGateway id="xgw_87" name="msg.sender == seller"><bpmn:incoming>Flow_82</bpmn:incoming><bpmn:outgoing>Flow_83</bpmn:outgoing><bpmn:outgoing>Flow_84</bpmn:outgoing></bpmn:exclusiveGateway>
+    <bpmn:endEvent id="rev_88" name="Revert"><bpmn:incoming>Flow_83</bpmn:incoming><bpmn:errorEventDefinition errorRef="Error_Revert"/></bpmn:endEvent>
+    <bpmn:task id="tas_89" name="[_removeAuction] delete tokenIdToAuction[_tokenId]"><bpmn:incoming>Flow_84</bpmn:incoming><bpmn:outgoing>Flow_85</bpmn:outgoing></bpmn:task>
+    <bpmn:serviceTask id="ser_90" name="[_transfer] nonFungibleContract.transfer(_receiver, _tokenId)"><bpmn:incoming>Flow_85</bpmn:incoming><bpmn:outgoing>Flow_86</bpmn:outgoing></bpmn:serviceTask>
+    <bpmn:task id="tas_91" name="[_cancelAuction] AuctionCancelled(_tokenId)"><bpmn:incoming>Flow_86</bpmn:incoming><bpmn:outgoing>Flow_87</bpmn:outgoing></bpmn:task>
+    <bpmn:endEvent id="end_92" name="Transaction réussie"><bpmn:incoming>Flow_87</bpmn:incoming></bpmn:endEvent>
+    <bpmn:sequenceFlow id="Flow_78" sourceRef="sta_82" targetRef="tas_83"/>
+    <bpmn:sequenceFlow id="Flow_79" sourceRef="tas_83" targetRef="xgw_84"/>
+    <bpmn:sequenceFlow id="Flow_80" sourceRef="xgw_84" targetRef="rev_85" name="Non"/>
+    <bpmn:sequenceFlow id="Flow_81" sourceRef="xgw_84" targetRef="tas_86" name="Oui"/>
+    <bpmn:sequenceFlow id="Flow_82" sourceRef="tas_86" targetRef="xgw_87"/>
+    <bpmn:sequenceFlow id="Flow_83" sourceRef="xgw_87" targetRef="rev_88" name="Non"/>
+    <bpmn:sequenceFlow id="Flow_84" sourceRef="xgw_87" targetRef="tas_89" name="Oui"/>
+    <bpmn:sequenceFlow id="Flow_85" sourceRef="tas_89" targetRef="ser_90"/>
+    <bpmn:sequenceFlow id="Flow_86" sourceRef="ser_90" targetRef="tas_91"/>
+    <bpmn:sequenceFlow id="Flow_87" sourceRef="tas_91" targetRef="end_92"/>
+    <bpmn:startEvent id="sta_93" name="cancelAuctionWhenPaused(uint256)"><bpmn:outgoing>Flow_88</bpmn:outgoing></bpmn:startEvent>
+    <bpmn:exclusiveGateway id="xgw_94" name="whenPaused : paused"><bpmn:incoming>Flow_88</bpmn:incoming><bpmn:outgoing>Flow_89</bpmn:outgoing><bpmn:outgoing>Flow_90</bpmn:outgoing></bpmn:exclusiveGateway>
+    <bpmn:endEvent id="rev_95" name="Revert (whenPaused)"><bpmn:incoming>Flow_89</bpmn:incoming><bpmn:errorEventDefinition errorRef="Error_Revert"/></bpmn:endEvent>
+    <bpmn:exclusiveGateway id="xgw_96" name="onlyOwner : msg.sender == owner"><bpmn:incoming>Flow_90</bpmn:incoming><bpmn:outgoing>Flow_91</bpmn:outgoing><bpmn:outgoing>Flow_92</bpmn:outgoing></bpmn:exclusiveGateway>
+    <bpmn:endEvent id="rev_97" name="Revert (onlyOwner)"><bpmn:incoming>Flow_91</bpmn:incoming><bpmn:errorEventDefinition errorRef="Error_Revert"/></bpmn:endEvent>
+    <bpmn:task id="tas_98" name="Auction storage auction = tokenIdToAuction[_tokenId]"><bpmn:incoming>Flow_92</bpmn:incoming><bpmn:outgoing>Flow_93</bpmn:outgoing></bpmn:task>
+    <bpmn:exclusiveGateway id="xgw_99" name="_isOnAuction(auction)"><bpmn:incoming>Flow_93</bpmn:incoming><bpmn:outgoing>Flow_94</bpmn:outgoing><bpmn:outgoing>Flow_95</bpmn:outgoing></bpmn:exclusiveGateway>
+    <bpmn:endEvent id="rev_100" name="Revert"><bpmn:incoming>Flow_94</bpmn:incoming><bpmn:errorEventDefinition errorRef="Error_Revert"/></bpmn:endEvent>
+    <bpmn:task id="tas_101" name="[_removeAuction] delete tokenIdToAuction[_tokenId]"><bpmn:incoming>Flow_95</bpmn:incoming><bpmn:outgoing>Flow_96</bpmn:outgoing></bpmn:task>
+    <bpmn:serviceTask id="ser_102" name="[_transfer] nonFungibleContract.transfer(_receiver, _tokenId)"><bpmn:incoming>Flow_96</bpmn:incoming><bpmn:outgoing>Flow_97</bpmn:outgoing></bpmn:serviceTask>
+    <bpmn:task id="tas_103" name="[_cancelAuction] AuctionCancelled(_tokenId)"><bpmn:incoming>Flow_97</bpmn:incoming><bpmn:outgoing>Flow_98</bpmn:outgoing></bpmn:task>
+    <bpmn:endEvent id="end_104" name="Transaction réussie"><bpmn:incoming>Flow_98</bpmn:incoming></bpmn:endEvent>
+    <bpmn:sequenceFlow id="Flow_88" sourceRef="sta_93" targetRef="xgw_94"/>
+    <bpmn:sequenceFlow id="Flow_89" sourceRef="xgw_94" targetRef="rev_95" name="Non"/>
+    <bpmn:sequenceFlow id="Flow_90" sourceRef="xgw_94" targetRef="xgw_96" name="Oui"/>
+    <bpmn:sequenceFlow id="Flow_91" sourceRef="xgw_96" targetRef="rev_97" name="Non"/>
+    <bpmn:sequenceFlow id="Flow_92" sourceRef="xgw_96" targetRef="tas_98" name="Oui"/>
+    <bpmn:sequenceFlow id="Flow_93" sourceRef="tas_98" targetRef="xgw_99"/>
+    <bpmn:sequenceFlow id="Flow_94" sourceRef="xgw_99" targetRef="rev_100" name="Non"/>
+    <bpmn:sequenceFlow id="Flow_95" sourceRef="xgw_99" targetRef="tas_101" name="Oui"/>
+    <bpmn:sequenceFlow id="Flow_96" sourceRef="tas_101" targetRef="ser_102"/>
+    <bpmn:sequenceFlow id="Flow_97" sourceRef="ser_102" targetRef="tas_103"/>
+    <bpmn:sequenceFlow id="Flow_98" sourceRef="tas_103" targetRef="end_104"/>
+    <bpmn:startEvent id="sta_105" name="getAuction(uint256)"><bpmn:outgoing>Flow_99</bpmn:outgoing></bpmn:startEvent>
+    <bpmn:task id="tas_106" name="Auction storage auction = tokenIdToAuction[_tokenId]"><bpmn:incoming>Flow_99</bpmn:incoming><bpmn:outgoing>Flow_100</bpmn:outgoing></bpmn:task>
+    <bpmn:exclusiveGateway id="xgw_107" name="_isOnAuction(auction)"><bpmn:incoming>Flow_100</bpmn:incoming><bpmn:outgoing>Flow_101</bpmn:outgoing><bpmn:outgoing>Flow_102</bpmn:outgoing></bpmn:exclusiveGateway>
+    <bpmn:endEvent id="rev_108" name="Revert"><bpmn:incoming>Flow_101</bpmn:incoming><bpmn:errorEventDefinition errorRef="Error_Revert"/></bpmn:endEvent>
+    <bpmn:endEvent id="end_109" name="return ( auction.seller, auction.starti…"><bpmn:incoming>Flow_102</bpmn:incoming></bpmn:endEvent>
+    <bpmn:sequenceFlow id="Flow_99" sourceRef="sta_105" targetRef="tas_106"/>
+    <bpmn:sequenceFlow id="Flow_100" sourceRef="tas_106" targetRef="xgw_107"/>
+    <bpmn:sequenceFlow id="Flow_101" sourceRef="xgw_107" targetRef="rev_108" name="Non"/>
+    <bpmn:sequenceFlow id="Flow_102" sourceRef="xgw_107" targetRef="end_109" name="Oui"/>
+    <bpmn:startEvent id="sta_110" name="getCurrentPrice(uint256)"><bpmn:outgoing>Flow_103</bpmn:outgoing></bpmn:startEvent>
+    <bpmn:task id="tas_111" name="Auction storage auction = tokenIdToAuction[_tokenId]"><bpmn:incoming>Flow_103</bpmn:incoming><bpmn:outgoing>Flow_104</bpmn:outgoing></bpmn:task>
+    <bpmn:exclusiveGateway id="xgw_112" name="_isOnAuction(auction)"><bpmn:incoming>Flow_104</bpmn:incoming><bpmn:outgoing>Flow_105</bpmn:outgoing><bpmn:outgoing>Flow_106</bpmn:outgoing></bpmn:exclusiveGateway>
+    <bpmn:endEvent id="rev_113" name="Revert"><bpmn:incoming>Flow_105</bpmn:incoming><bpmn:errorEventDefinition errorRef="Error_Revert"/></bpmn:endEvent>
+    <bpmn:task id="tas_114" name="[_currentPrice] uint256 secondsPassed = 0"><bpmn:incoming>Flow_106</bpmn:incoming><bpmn:outgoing>Flow_107</bpmn:outgoing></bpmn:task>
+    <bpmn:exclusiveGateway id="xgw_115" name="[_currentPrice] now &gt; _auction.startedAt"><bpmn:incoming>Flow_107</bpmn:incoming><bpmn:outgoing>Flow_108</bpmn:outgoing><bpmn:outgoing>Flow_110</bpmn:outgoing></bpmn:exclusiveGateway>
+    <bpmn:task id="tas_116" name="[_currentPrice] secondsPassed = now - _auction.startedAt"><bpmn:incoming>Flow_108</bpmn:incoming><bpmn:outgoing>Flow_109</bpmn:outgoing></bpmn:task>
+    <bpmn:exclusiveGateway id="xgw_117" name=""><bpmn:incoming>Flow_109</bpmn:incoming><bpmn:incoming>Flow_110</bpmn:incoming><bpmn:outgoing>Flow_111</bpmn:outgoing></bpmn:exclusiveGateway>
+    <bpmn:exclusiveGateway id="xgw_118" name="[_computeCurrentPrice] _secondsPassed &gt;= _duration"><bpmn:incoming>Flow_111</bpmn:incoming><bpmn:outgoing>Flow_112</bpmn:outgoing><bpmn:outgoing>Flow_113</bpmn:outgoing></bpmn:exclusiveGateway>
+    <bpmn:task id="tas_119" name="[_computeCurrentPrice] return _endingPrice"><bpmn:incoming>Flow_112</bpmn:incoming><bpmn:outgoing>Flow_117</bpmn:outgoing></bpmn:task>
+    <bpmn:task id="tas_120" name="[_computeCurrentPrice] int256 totalPriceChange = int256(_endingPrice) - int256(_startin…"><bpmn:incoming>Flow_113</bpmn:incoming><bpmn:outgoing>Flow_114</bpmn:outgoing></bpmn:task>
+    <bpmn:task id="tas_121" name="[_computeCurrentPrice] int256 currentPriceChange = totalPriceChange * int256(_secondsPa…"><bpmn:incoming>Flow_114</bpmn:incoming><bpmn:outgoing>Flow_115</bpmn:outgoing></bpmn:task>
+    <bpmn:task id="tas_122" name="[_computeCurrentPrice] int256 currentPrice = int256(_startingPrice) + currentPriceChange"><bpmn:incoming>Flow_115</bpmn:incoming><bpmn:outgoing>Flow_116</bpmn:outgoing></bpmn:task>
+    <bpmn:task id="tas_123" name="[_computeCurrentPrice] return uint256(currentPrice)"><bpmn:incoming>Flow_116</bpmn:incoming><bpmn:outgoing>Flow_118</bpmn:outgoing></bpmn:task>
+    <bpmn:exclusiveGateway id="xgw_124" name=""><bpmn:incoming>Flow_117</bpmn:incoming><bpmn:incoming>Flow_118</bpmn:incoming><bpmn:outgoing>Flow_119</bpmn:outgoing></bpmn:exclusiveGateway>
+    <bpmn:endEvent id="end_125" name="return _currentPrice(auction)"><bpmn:incoming>Flow_119</bpmn:incoming></bpmn:endEvent>
+    <bpmn:sequenceFlow id="Flow_103" sourceRef="sta_110" targetRef="tas_111"/>
+    <bpmn:sequenceFlow id="Flow_104" sourceRef="tas_111" targetRef="xgw_112"/>
+    <bpmn:sequenceFlow id="Flow_105" sourceRef="xgw_112" targetRef="rev_113" name="Non"/>
+    <bpmn:sequenceFlow id="Flow_106" sourceRef="xgw_112" targetRef="tas_114" name="Oui"/>
+    <bpmn:sequenceFlow id="Flow_107" sourceRef="tas_114" targetRef="xgw_115"/>
+    <bpmn:sequenceFlow id="Flow_108" sourceRef="xgw_115" targetRef="tas_116" name="Oui"/>
+    <bpmn:sequenceFlow id="Flow_109" sourceRef="tas_116" targetRef="xgw_117"/>
+    <bpmn:sequenceFlow id="Flow_110" sourceRef="xgw_115" targetRef="xgw_117" name="Non"/>
+    <bpmn:sequenceFlow id="Flow_111" sourceRef="xgw_117" targetRef="xgw_118"/>
+    <bpmn:sequenceFlow id="Flow_112" sourceRef="xgw_118" targetRef="tas_119" name="Oui"/>
+    <bpmn:sequenceFlow id="Flow_113" sourceRef="xgw_118" targetRef="tas_120" name="Non"/>
+    <bpmn:sequenceFlow id="Flow_114" sourceRef="tas_120" targetRef="tas_121"/>
+    <bpmn:sequenceFlow id="Flow_115" sourceRef="tas_121" targetRef="tas_122"/>
+    <bpmn:sequenceFlow id="Flow_116" sourceRef="tas_122" targetRef="tas_123"/>
+    <bpmn:sequenceFlow id="Flow_117" sourceRef="tas_119" targetRef="xgw_124"/>
+    <bpmn:sequenceFlow id="Flow_118" sourceRef="tas_123" targetRef="xgw_124"/>
+    <bpmn:sequenceFlow id="Flow_119" sourceRef="xgw_124" targetRef="end_125"/>
+    <bpmn:startEvent id="sta_126" name="averageGen0SalePrice()"><bpmn:outgoing>Flow_120</bpmn:outgoing></bpmn:startEvent>
+    <bpmn:task id="tas_127" name="uint256 sum = 0"><bpmn:incoming>Flow_120</bpmn:incoming><bpmn:outgoing>Flow_121</bpmn:outgoing></bpmn:task>
+    <bpmn:task id="tas_128" name="for (uint256 i = 0; i &lt; 5; i++) → sum += lastGen0SalePrices[i]"><bpmn:incoming>Flow_121</bpmn:incoming><bpmn:outgoing>Flow_122</bpmn:outgoing><bpmn:standardLoopCharacteristics/></bpmn:task>
+    <bpmn:endEvent id="end_129" name="return sum / 5"><bpmn:incoming>Flow_122</bpmn:incoming></bpmn:endEvent>
+    <bpmn:sequenceFlow id="Flow_120" sourceRef="sta_126" targetRef="tas_127"/>
+    <bpmn:sequenceFlow id="Flow_121" sourceRef="tas_127" targetRef="tas_128"/>
+    <bpmn:sequenceFlow id="Flow_122" sourceRef="tas_128" targetRef="end_129"/>
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="BPMNDiagram_1"><bpmndi:BPMNPlane id="BPMNPlane_1" bpmnElement="Collaboration_1">
+    <bpmndi:BPMNShape id="Participant_1_di" bpmnElement="Participant_1" isHorizontal="true"><dc:Bounds x="40" y="40" width="4722" height="4017"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="Lane_1_di" bpmnElement="Lane_1" isHorizontal="true"><dc:Bounds x="70" y="40" width="4692" height="188"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="Lane_2_di" bpmnElement="Lane_2" isHorizontal="true"><dc:Bounds x="70" y="228" width="4692" height="331"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="Lane_3_di" bpmnElement="Lane_3" isHorizontal="true"><dc:Bounds x="70" y="559" width="4692" height="331"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="Lane_4_di" bpmnElement="Lane_4" isHorizontal="true"><dc:Bounds x="70" y="890" width="4692" height="331"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="Lane_5_di" bpmnElement="Lane_5" isHorizontal="true"><dc:Bounds x="70" y="1221" width="4692" height="331"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="Lane_6_di" bpmnElement="Lane_6" isHorizontal="true"><dc:Bounds x="70" y="1552" width="4692" height="331"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="Lane_7_di" bpmnElement="Lane_7" isHorizontal="true"><dc:Bounds x="70" y="1883" width="4692" height="331"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="Lane_8_di" bpmnElement="Lane_8" isHorizontal="true"><dc:Bounds x="70" y="2214" width="4692" height="331"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="Lane_9_di" bpmnElement="Lane_9" isHorizontal="true"><dc:Bounds x="70" y="2545" width="4692" height="331"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="Lane_10_di" bpmnElement="Lane_10" isHorizontal="true"><dc:Bounds x="70" y="2876" width="4692" height="331"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="Lane_11_di" bpmnElement="Lane_11" isHorizontal="true"><dc:Bounds x="70" y="3207" width="4692" height="331"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="Lane_12_di" bpmnElement="Lane_12" isHorizontal="true"><dc:Bounds x="70" y="3538" width="4692" height="331"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="Lane_13_di" bpmnElement="Lane_13" isHorizontal="true"><dc:Bounds x="70" y="3869" width="4692" height="188"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="sta_1_di" bpmnElement="sta_1"><dc:Bounds x="140" y="104" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="88" y="144" width="140" height="44"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="tas_2_di" bpmnElement="tas_2"><dc:Bounds x="216" y="80" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="end_3_di" bpmnElement="end_3"><dc:Bounds x="426" y="104" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="389" y="144" width="110" height="44"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNEdge id="Flow_1_di" bpmnElement="Flow_1"><di:waypoint x="176" y="122"/><di:waypoint x="216" y="122"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_2_di" bpmnElement="Flow_2"><di:waypoint x="386" y="122"/><di:waypoint x="426" y="122"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNShape id="sta_4_di" bpmnElement="sta_4"><dc:Bounds x="140" y="325" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="88" y="365" width="140" height="44"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="xgw_5_di" bpmnElement="xgw_5" isMarkerVisible="true"><dc:Bounds x="216" y="318" width="50" height="50"/><bpmndi:BPMNLabel><dc:Bounds x="176" y="268" width="130" height="46"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="rev_6_di" bpmnElement="rev_6"><dc:Bounds x="223" y="435" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="186" y="475" width="110" height="44"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="xgw_7_di" bpmnElement="xgw_7" isMarkerVisible="true"><dc:Bounds x="356" y="318" width="50" height="50"/><bpmndi:BPMNLabel><dc:Bounds x="316" y="268" width="130" height="46"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="tas_8_di" bpmnElement="tas_8"><dc:Bounds x="446" y="301" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="xgw_9_di" bpmnElement="xgw_9" isMarkerVisible="true"><dc:Bounds x="656" y="318" width="50" height="50"/><bpmndi:BPMNLabel><dc:Bounds x="616" y="268" width="130" height="46"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="end_10_di" bpmnElement="end_10"><dc:Bounds x="746" y="325" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="709" y="365" width="110" height="44"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNEdge id="Flow_3_di" bpmnElement="Flow_3"><di:waypoint x="176" y="343"/><di:waypoint x="216" y="343"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_4_di" bpmnElement="Flow_4"><di:waypoint x="241" y="368"/><di:waypoint x="241" y="435"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_5_di" bpmnElement="Flow_5"><di:waypoint x="266" y="343"/><di:waypoint x="356" y="343"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_6_di" bpmnElement="Flow_6"><di:waypoint x="406" y="343"/><di:waypoint x="446" y="343"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_7_di" bpmnElement="Flow_7"><di:waypoint x="616" y="343"/><di:waypoint x="656" y="343"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_8_di" bpmnElement="Flow_8"><di:waypoint x="381" y="368"/><di:waypoint x="381" y="425"/><di:waypoint x="681" y="425"/><di:waypoint x="681" y="368"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_9_di" bpmnElement="Flow_9"><di:waypoint x="706" y="343"/><di:waypoint x="746" y="343"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNShape id="sta_11_di" bpmnElement="sta_11"><dc:Bounds x="140" y="656" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="88" y="696" width="140" height="44"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="xgw_12_di" bpmnElement="xgw_12" isMarkerVisible="true"><dc:Bounds x="216" y="649" width="50" height="50"/><bpmndi:BPMNLabel><dc:Bounds x="176" y="599" width="130" height="46"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="rev_13_di" bpmnElement="rev_13"><dc:Bounds x="223" y="766" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="186" y="806" width="110" height="44"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="xgw_14_di" bpmnElement="xgw_14" isMarkerVisible="true"><dc:Bounds x="356" y="649" width="50" height="50"/><bpmndi:BPMNLabel><dc:Bounds x="316" y="599" width="130" height="46"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="rev_15_di" bpmnElement="rev_15"><dc:Bounds x="363" y="766" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="326" y="806" width="110" height="44"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="tas_16_di" bpmnElement="tas_16"><dc:Bounds x="496" y="632" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="tas_17_di" bpmnElement="tas_17"><dc:Bounds x="706" y="632" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="end_18_di" bpmnElement="end_18"><dc:Bounds x="916" y="656" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="879" y="696" width="110" height="44"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNEdge id="Flow_10_di" bpmnElement="Flow_10"><di:waypoint x="176" y="674"/><di:waypoint x="216" y="674"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_11_di" bpmnElement="Flow_11"><di:waypoint x="241" y="699"/><di:waypoint x="241" y="766"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_12_di" bpmnElement="Flow_12"><di:waypoint x="266" y="674"/><di:waypoint x="356" y="674"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_13_di" bpmnElement="Flow_13"><di:waypoint x="381" y="699"/><di:waypoint x="381" y="766"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_14_di" bpmnElement="Flow_14"><di:waypoint x="406" y="674"/><di:waypoint x="496" y="674"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_15_di" bpmnElement="Flow_15"><di:waypoint x="666" y="674"/><di:waypoint x="706" y="674"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_16_di" bpmnElement="Flow_16"><di:waypoint x="876" y="674"/><di:waypoint x="916" y="674"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNShape id="sta_19_di" bpmnElement="sta_19"><dc:Bounds x="140" y="987" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="88" y="1027" width="140" height="44"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="xgw_20_di" bpmnElement="xgw_20" isMarkerVisible="true"><dc:Bounds x="216" y="980" width="50" height="50"/><bpmndi:BPMNLabel><dc:Bounds x="176" y="930" width="130" height="46"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="rev_21_di" bpmnElement="rev_21"><dc:Bounds x="223" y="1097" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="186" y="1137" width="110" height="44"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="xgw_22_di" bpmnElement="xgw_22" isMarkerVisible="true"><dc:Bounds x="356" y="980" width="50" height="50"/><bpmndi:BPMNLabel><dc:Bounds x="316" y="930" width="130" height="46"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="rev_23_di" bpmnElement="rev_23"><dc:Bounds x="363" y="1097" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="326" y="1137" width="110" height="44"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="tas_24_di" bpmnElement="tas_24"><dc:Bounds x="496" y="963" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="tas_25_di" bpmnElement="tas_25"><dc:Bounds x="706" y="963" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="end_26_di" bpmnElement="end_26"><dc:Bounds x="916" y="987" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="879" y="1027" width="110" height="44"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNEdge id="Flow_17_di" bpmnElement="Flow_17"><di:waypoint x="176" y="1005"/><di:waypoint x="216" y="1005"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_18_di" bpmnElement="Flow_18"><di:waypoint x="241" y="1030"/><di:waypoint x="241" y="1097"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_19_di" bpmnElement="Flow_19"><di:waypoint x="266" y="1005"/><di:waypoint x="356" y="1005"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_20_di" bpmnElement="Flow_20"><di:waypoint x="381" y="1030"/><di:waypoint x="381" y="1097"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_21_di" bpmnElement="Flow_21"><di:waypoint x="406" y="1005"/><di:waypoint x="496" y="1005"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_22_di" bpmnElement="Flow_22"><di:waypoint x="666" y="1005"/><di:waypoint x="706" y="1005"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_23_di" bpmnElement="Flow_23"><di:waypoint x="876" y="1005"/><di:waypoint x="916" y="1005"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNShape id="sta_27_di" bpmnElement="sta_27"><dc:Bounds x="140" y="1318" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="88" y="1358" width="140" height="44"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="xgw_28_di" bpmnElement="xgw_28" isMarkerVisible="true"><dc:Bounds x="216" y="1311" width="50" height="50"/><bpmndi:BPMNLabel><dc:Bounds x="176" y="1261" width="130" height="46"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="rev_29_di" bpmnElement="rev_29"><dc:Bounds x="223" y="1428" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="186" y="1468" width="110" height="44"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="end_30_di" bpmnElement="end_30"><dc:Bounds x="356" y="1318" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="319" y="1358" width="110" height="44"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNEdge id="Flow_24_di" bpmnElement="Flow_24"><di:waypoint x="176" y="1336"/><di:waypoint x="216" y="1336"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_25_di" bpmnElement="Flow_25"><di:waypoint x="241" y="1361"/><di:waypoint x="241" y="1428"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_26_di" bpmnElement="Flow_26"><di:waypoint x="266" y="1336"/><di:waypoint x="356" y="1336"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNShape id="sta_31_di" bpmnElement="sta_31"><dc:Bounds x="140" y="1649" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="88" y="1689" width="140" height="44"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="tas_32_di" bpmnElement="tas_32"><dc:Bounds x="216" y="1625" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="xgw_33_di" bpmnElement="xgw_33" isMarkerVisible="true"><dc:Bounds x="426" y="1642" width="50" height="50"/><bpmndi:BPMNLabel><dc:Bounds x="386" y="1592" width="130" height="46"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="rev_34_di" bpmnElement="rev_34"><dc:Bounds x="433" y="1759" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="396" y="1799" width="110" height="44"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="sen_35_di" bpmnElement="sen_35"><dc:Bounds x="566" y="1625" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="end_36_di" bpmnElement="end_36"><dc:Bounds x="776" y="1649" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="739" y="1689" width="110" height="44"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNEdge id="Flow_27_di" bpmnElement="Flow_27"><di:waypoint x="176" y="1667"/><di:waypoint x="216" y="1667"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_28_di" bpmnElement="Flow_28"><di:waypoint x="386" y="1667"/><di:waypoint x="426" y="1667"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_29_di" bpmnElement="Flow_29"><di:waypoint x="451" y="1692"/><di:waypoint x="451" y="1759"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_30_di" bpmnElement="Flow_30"><di:waypoint x="476" y="1667"/><di:waypoint x="566" y="1667"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_31_di" bpmnElement="Flow_31"><di:waypoint x="736" y="1667"/><di:waypoint x="776" y="1667"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNShape id="sta_37_di" bpmnElement="sta_37"><dc:Bounds x="140" y="1980" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="88" y="2020" width="140" height="44"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="xgw_38_di" bpmnElement="xgw_38" isMarkerVisible="true"><dc:Bounds x="216" y="1973" width="50" height="50"/><bpmndi:BPMNLabel><dc:Bounds x="176" y="1923" width="130" height="46"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="rev_39_di" bpmnElement="rev_39"><dc:Bounds x="223" y="2090" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="186" y="2130" width="110" height="44"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="xgw_40_di" bpmnElement="xgw_40" isMarkerVisible="true"><dc:Bounds x="356" y="1973" width="50" height="50"/><bpmndi:BPMNLabel><dc:Bounds x="316" y="1923" width="130" height="46"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="rev_41_di" bpmnElement="rev_41"><dc:Bounds x="363" y="2090" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="326" y="2130" width="110" height="44"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="xgw_42_di" bpmnElement="xgw_42" isMarkerVisible="true"><dc:Bounds x="496" y="1973" width="50" height="50"/><bpmndi:BPMNLabel><dc:Bounds x="456" y="1923" width="130" height="46"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="rev_43_di" bpmnElement="rev_43"><dc:Bounds x="503" y="2090" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="466" y="2130" width="110" height="44"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="xgw_44_di" bpmnElement="xgw_44" isMarkerVisible="true"><dc:Bounds x="636" y="1973" width="50" height="50"/><bpmndi:BPMNLabel><dc:Bounds x="596" y="1923" width="130" height="46"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="rev_45_di" bpmnElement="rev_45"><dc:Bounds x="643" y="2090" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="606" y="2130" width="110" height="44"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="ser_46_di" bpmnElement="ser_46"><dc:Bounds x="776" y="1956" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="tas_47_di" bpmnElement="tas_47"><dc:Bounds x="986" y="1956" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="xgw_48_di" bpmnElement="xgw_48" isMarkerVisible="true"><dc:Bounds x="1196" y="1973" width="50" height="50"/><bpmndi:BPMNLabel><dc:Bounds x="1156" y="1923" width="130" height="46"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="rev_49_di" bpmnElement="rev_49"><dc:Bounds x="1203" y="2090" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="1166" y="2130" width="110" height="44"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="tas_50_di" bpmnElement="tas_50"><dc:Bounds x="1336" y="1956" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="tas_51_di" bpmnElement="tas_51"><dc:Bounds x="1546" y="1956" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="end_52_di" bpmnElement="end_52"><dc:Bounds x="1756" y="1980" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="1719" y="2020" width="110" height="44"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNEdge id="Flow_32_di" bpmnElement="Flow_32"><di:waypoint x="176" y="1998"/><di:waypoint x="216" y="1998"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_33_di" bpmnElement="Flow_33"><di:waypoint x="241" y="2023"/><di:waypoint x="241" y="2090"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_34_di" bpmnElement="Flow_34"><di:waypoint x="266" y="1998"/><di:waypoint x="356" y="1998"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_35_di" bpmnElement="Flow_35"><di:waypoint x="381" y="2023"/><di:waypoint x="381" y="2090"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_36_di" bpmnElement="Flow_36"><di:waypoint x="406" y="1998"/><di:waypoint x="496" y="1998"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_37_di" bpmnElement="Flow_37"><di:waypoint x="521" y="2023"/><di:waypoint x="521" y="2090"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_38_di" bpmnElement="Flow_38"><di:waypoint x="546" y="1998"/><di:waypoint x="636" y="1998"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_39_di" bpmnElement="Flow_39"><di:waypoint x="661" y="2023"/><di:waypoint x="661" y="2090"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_40_di" bpmnElement="Flow_40"><di:waypoint x="686" y="1998"/><di:waypoint x="776" y="1998"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_41_di" bpmnElement="Flow_41"><di:waypoint x="946" y="1998"/><di:waypoint x="986" y="1998"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_42_di" bpmnElement="Flow_42"><di:waypoint x="1156" y="1998"/><di:waypoint x="1196" y="1998"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_43_di" bpmnElement="Flow_43"><di:waypoint x="1221" y="2023"/><di:waypoint x="1221" y="2090"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_44_di" bpmnElement="Flow_44"><di:waypoint x="1246" y="1998"/><di:waypoint x="1336" y="1998"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_45_di" bpmnElement="Flow_45"><di:waypoint x="1506" y="1998"/><di:waypoint x="1546" y="1998"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_46_di" bpmnElement="Flow_46"><di:waypoint x="1716" y="1998"/><di:waypoint x="1756" y="1998"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNShape id="sta_53_di" bpmnElement="sta_53"><dc:Bounds x="140" y="2311" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="88" y="2351" width="140" height="44"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="tas_54_di" bpmnElement="tas_54"><dc:Bounds x="216" y="2287" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="tas_55_di" bpmnElement="tas_55"><dc:Bounds x="426" y="2287" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="xgw_56_di" bpmnElement="xgw_56" isMarkerVisible="true"><dc:Bounds x="636" y="2304" width="50" height="50"/><bpmndi:BPMNLabel><dc:Bounds x="596" y="2254" width="130" height="46"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="rev_57_di" bpmnElement="rev_57"><dc:Bounds x="643" y="2421" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="606" y="2461" width="110" height="44"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="tas_58_di" bpmnElement="tas_58"><dc:Bounds x="776" y="2287" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="xgw_59_di" bpmnElement="xgw_59" isMarkerVisible="true"><dc:Bounds x="986" y="2304" width="50" height="50"/><bpmndi:BPMNLabel><dc:Bounds x="946" y="2254" width="130" height="46"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="tas_60_di" bpmnElement="tas_60"><dc:Bounds x="1076" y="2287" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="xgw_61_di" bpmnElement="xgw_61" isMarkerVisible="true"><dc:Bounds x="1286" y="2304" width="50" height="50"/><bpmndi:BPMNLabel><dc:Bounds x="1246" y="2254" width="130" height="46"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="tas_62_di" bpmnElement="tas_62"><dc:Bounds x="1376" y="2287" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="xgw_63_di" bpmnElement="xgw_63" isMarkerVisible="true"><dc:Bounds x="1586" y="2304" width="50" height="50"/><bpmndi:BPMNLabel><dc:Bounds x="1546" y="2254" width="130" height="46"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="rev_64_di" bpmnElement="rev_64"><dc:Bounds x="1593" y="2421" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="1556" y="2461" width="110" height="44"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="tas_65_di" bpmnElement="tas_65"><dc:Bounds x="1726" y="2287" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="tas_66_di" bpmnElement="tas_66"><dc:Bounds x="1936" y="2287" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="xgw_67_di" bpmnElement="xgw_67" isMarkerVisible="true"><dc:Bounds x="2146" y="2304" width="50" height="50"/><bpmndi:BPMNLabel><dc:Bounds x="2106" y="2254" width="130" height="46"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="tas_68_di" bpmnElement="tas_68"><dc:Bounds x="2236" y="2287" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="tas_69_di" bpmnElement="tas_69"><dc:Bounds x="2446" y="2287" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="sen_70_di" bpmnElement="sen_70"><dc:Bounds x="2656" y="2287" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="xgw_71_di" bpmnElement="xgw_71" isMarkerVisible="true"><dc:Bounds x="2866" y="2304" width="50" height="50"/><bpmndi:BPMNLabel><dc:Bounds x="2826" y="2254" width="130" height="46"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="tas_72_di" bpmnElement="tas_72"><dc:Bounds x="2956" y="2287" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="sen_73_di" bpmnElement="sen_73"><dc:Bounds x="3166" y="2287" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="tas_74_di" bpmnElement="tas_74"><dc:Bounds x="3376" y="2287" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="tas_75_di" bpmnElement="tas_75"><dc:Bounds x="3586" y="2287" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="ser_76_di" bpmnElement="ser_76"><dc:Bounds x="3796" y="2287" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="xgw_77_di" bpmnElement="xgw_77" isMarkerVisible="true"><dc:Bounds x="4006" y="2304" width="50" height="50"/><bpmndi:BPMNLabel><dc:Bounds x="3966" y="2254" width="130" height="46"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="tas_78_di" bpmnElement="tas_78"><dc:Bounds x="4096" y="2287" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="tas_79_di" bpmnElement="tas_79"><dc:Bounds x="4306" y="2287" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="xgw_80_di" bpmnElement="xgw_80" isMarkerVisible="true"><dc:Bounds x="4516" y="2304" width="50" height="50"/><bpmndi:BPMNLabel><dc:Bounds x="4476" y="2254" width="130" height="46"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="end_81_di" bpmnElement="end_81"><dc:Bounds x="4606" y="2311" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="4569" y="2351" width="110" height="44"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNEdge id="Flow_47_di" bpmnElement="Flow_47"><di:waypoint x="176" y="2329"/><di:waypoint x="216" y="2329"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_48_di" bpmnElement="Flow_48"><di:waypoint x="386" y="2329"/><di:waypoint x="426" y="2329"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_49_di" bpmnElement="Flow_49"><di:waypoint x="596" y="2329"/><di:waypoint x="636" y="2329"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_50_di" bpmnElement="Flow_50"><di:waypoint x="661" y="2354"/><di:waypoint x="661" y="2421"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_51_di" bpmnElement="Flow_51"><di:waypoint x="686" y="2329"/><di:waypoint x="776" y="2329"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_52_di" bpmnElement="Flow_52"><di:waypoint x="946" y="2329"/><di:waypoint x="986" y="2329"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_53_di" bpmnElement="Flow_53"><di:waypoint x="1036" y="2329"/><di:waypoint x="1076" y="2329"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_54_di" bpmnElement="Flow_54"><di:waypoint x="1246" y="2329"/><di:waypoint x="1286" y="2329"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_55_di" bpmnElement="Flow_55"><di:waypoint x="1011" y="2354"/><di:waypoint x="1011" y="2411"/><di:waypoint x="1311" y="2411"/><di:waypoint x="1311" y="2354"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_56_di" bpmnElement="Flow_56"><di:waypoint x="1336" y="2329"/><di:waypoint x="1376" y="2329"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_57_di" bpmnElement="Flow_57"><di:waypoint x="1546" y="2329"/><di:waypoint x="1586" y="2329"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_58_di" bpmnElement="Flow_58"><di:waypoint x="1611" y="2354"/><di:waypoint x="1611" y="2421"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_59_di" bpmnElement="Flow_59"><di:waypoint x="1636" y="2329"/><di:waypoint x="1726" y="2329"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_60_di" bpmnElement="Flow_60"><di:waypoint x="1896" y="2329"/><di:waypoint x="1936" y="2329"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_61_di" bpmnElement="Flow_61"><di:waypoint x="2106" y="2329"/><di:waypoint x="2146" y="2329"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_62_di" bpmnElement="Flow_62"><di:waypoint x="2196" y="2329"/><di:waypoint x="2236" y="2329"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_63_di" bpmnElement="Flow_63"><di:waypoint x="2406" y="2329"/><di:waypoint x="2446" y="2329"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_64_di" bpmnElement="Flow_64"><di:waypoint x="2616" y="2329"/><di:waypoint x="2656" y="2329"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_65_di" bpmnElement="Flow_65"><di:waypoint x="2826" y="2329"/><di:waypoint x="2866" y="2329"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_66_di" bpmnElement="Flow_66"><di:waypoint x="2171" y="2354"/><di:waypoint x="2171" y="2411"/><di:waypoint x="2891" y="2411"/><di:waypoint x="2891" y="2354"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_67_di" bpmnElement="Flow_67"><di:waypoint x="2916" y="2329"/><di:waypoint x="2956" y="2329"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_68_di" bpmnElement="Flow_68"><di:waypoint x="3126" y="2329"/><di:waypoint x="3166" y="2329"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_69_di" bpmnElement="Flow_69"><di:waypoint x="3336" y="2329"/><di:waypoint x="3376" y="2329"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_70_di" bpmnElement="Flow_70"><di:waypoint x="3546" y="2329"/><di:waypoint x="3586" y="2329"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_71_di" bpmnElement="Flow_71"><di:waypoint x="3756" y="2329"/><di:waypoint x="3796" y="2329"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_72_di" bpmnElement="Flow_72"><di:waypoint x="3966" y="2329"/><di:waypoint x="4006" y="2329"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_73_di" bpmnElement="Flow_73"><di:waypoint x="4056" y="2329"/><di:waypoint x="4096" y="2329"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_74_di" bpmnElement="Flow_74"><di:waypoint x="4266" y="2329"/><di:waypoint x="4306" y="2329"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_75_di" bpmnElement="Flow_75"><di:waypoint x="4476" y="2329"/><di:waypoint x="4516" y="2329"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_76_di" bpmnElement="Flow_76"><di:waypoint x="4031" y="2354"/><di:waypoint x="4031" y="2411"/><di:waypoint x="4541" y="2411"/><di:waypoint x="4541" y="2354"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_77_di" bpmnElement="Flow_77"><di:waypoint x="4566" y="2329"/><di:waypoint x="4606" y="2329"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNShape id="sta_82_di" bpmnElement="sta_82"><dc:Bounds x="140" y="2642" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="88" y="2682" width="140" height="44"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="tas_83_di" bpmnElement="tas_83"><dc:Bounds x="216" y="2618" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="xgw_84_di" bpmnElement="xgw_84" isMarkerVisible="true"><dc:Bounds x="426" y="2635" width="50" height="50"/><bpmndi:BPMNLabel><dc:Bounds x="386" y="2585" width="130" height="46"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="rev_85_di" bpmnElement="rev_85"><dc:Bounds x="433" y="2752" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="396" y="2792" width="110" height="44"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="tas_86_di" bpmnElement="tas_86"><dc:Bounds x="566" y="2618" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="xgw_87_di" bpmnElement="xgw_87" isMarkerVisible="true"><dc:Bounds x="776" y="2635" width="50" height="50"/><bpmndi:BPMNLabel><dc:Bounds x="736" y="2585" width="130" height="46"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="rev_88_di" bpmnElement="rev_88"><dc:Bounds x="783" y="2752" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="746" y="2792" width="110" height="44"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="tas_89_di" bpmnElement="tas_89"><dc:Bounds x="916" y="2618" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="ser_90_di" bpmnElement="ser_90"><dc:Bounds x="1126" y="2618" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="tas_91_di" bpmnElement="tas_91"><dc:Bounds x="1336" y="2618" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="end_92_di" bpmnElement="end_92"><dc:Bounds x="1546" y="2642" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="1509" y="2682" width="110" height="44"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNEdge id="Flow_78_di" bpmnElement="Flow_78"><di:waypoint x="176" y="2660"/><di:waypoint x="216" y="2660"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_79_di" bpmnElement="Flow_79"><di:waypoint x="386" y="2660"/><di:waypoint x="426" y="2660"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_80_di" bpmnElement="Flow_80"><di:waypoint x="451" y="2685"/><di:waypoint x="451" y="2752"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_81_di" bpmnElement="Flow_81"><di:waypoint x="476" y="2660"/><di:waypoint x="566" y="2660"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_82_di" bpmnElement="Flow_82"><di:waypoint x="736" y="2660"/><di:waypoint x="776" y="2660"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_83_di" bpmnElement="Flow_83"><di:waypoint x="801" y="2685"/><di:waypoint x="801" y="2752"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_84_di" bpmnElement="Flow_84"><di:waypoint x="826" y="2660"/><di:waypoint x="916" y="2660"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_85_di" bpmnElement="Flow_85"><di:waypoint x="1086" y="2660"/><di:waypoint x="1126" y="2660"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_86_di" bpmnElement="Flow_86"><di:waypoint x="1296" y="2660"/><di:waypoint x="1336" y="2660"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_87_di" bpmnElement="Flow_87"><di:waypoint x="1506" y="2660"/><di:waypoint x="1546" y="2660"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNShape id="sta_93_di" bpmnElement="sta_93"><dc:Bounds x="140" y="2973" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="88" y="3013" width="140" height="44"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="xgw_94_di" bpmnElement="xgw_94" isMarkerVisible="true"><dc:Bounds x="216" y="2966" width="50" height="50"/><bpmndi:BPMNLabel><dc:Bounds x="176" y="2916" width="130" height="46"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="rev_95_di" bpmnElement="rev_95"><dc:Bounds x="223" y="3083" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="186" y="3123" width="110" height="44"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="xgw_96_di" bpmnElement="xgw_96" isMarkerVisible="true"><dc:Bounds x="356" y="2966" width="50" height="50"/><bpmndi:BPMNLabel><dc:Bounds x="316" y="2916" width="130" height="46"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="rev_97_di" bpmnElement="rev_97"><dc:Bounds x="363" y="3083" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="326" y="3123" width="110" height="44"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="tas_98_di" bpmnElement="tas_98"><dc:Bounds x="496" y="2949" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="xgw_99_di" bpmnElement="xgw_99" isMarkerVisible="true"><dc:Bounds x="706" y="2966" width="50" height="50"/><bpmndi:BPMNLabel><dc:Bounds x="666" y="2916" width="130" height="46"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="rev_100_di" bpmnElement="rev_100"><dc:Bounds x="713" y="3083" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="676" y="3123" width="110" height="44"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="tas_101_di" bpmnElement="tas_101"><dc:Bounds x="846" y="2949" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="ser_102_di" bpmnElement="ser_102"><dc:Bounds x="1056" y="2949" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="tas_103_di" bpmnElement="tas_103"><dc:Bounds x="1266" y="2949" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="end_104_di" bpmnElement="end_104"><dc:Bounds x="1476" y="2973" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="1439" y="3013" width="110" height="44"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNEdge id="Flow_88_di" bpmnElement="Flow_88"><di:waypoint x="176" y="2991"/><di:waypoint x="216" y="2991"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_89_di" bpmnElement="Flow_89"><di:waypoint x="241" y="3016"/><di:waypoint x="241" y="3083"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_90_di" bpmnElement="Flow_90"><di:waypoint x="266" y="2991"/><di:waypoint x="356" y="2991"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_91_di" bpmnElement="Flow_91"><di:waypoint x="381" y="3016"/><di:waypoint x="381" y="3083"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_92_di" bpmnElement="Flow_92"><di:waypoint x="406" y="2991"/><di:waypoint x="496" y="2991"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_93_di" bpmnElement="Flow_93"><di:waypoint x="666" y="2991"/><di:waypoint x="706" y="2991"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_94_di" bpmnElement="Flow_94"><di:waypoint x="731" y="3016"/><di:waypoint x="731" y="3083"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_95_di" bpmnElement="Flow_95"><di:waypoint x="756" y="2991"/><di:waypoint x="846" y="2991"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_96_di" bpmnElement="Flow_96"><di:waypoint x="1016" y="2991"/><di:waypoint x="1056" y="2991"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_97_di" bpmnElement="Flow_97"><di:waypoint x="1226" y="2991"/><di:waypoint x="1266" y="2991"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_98_di" bpmnElement="Flow_98"><di:waypoint x="1436" y="2991"/><di:waypoint x="1476" y="2991"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNShape id="sta_105_di" bpmnElement="sta_105"><dc:Bounds x="140" y="3304" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="88" y="3344" width="140" height="44"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="tas_106_di" bpmnElement="tas_106"><dc:Bounds x="216" y="3280" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="xgw_107_di" bpmnElement="xgw_107" isMarkerVisible="true"><dc:Bounds x="426" y="3297" width="50" height="50"/><bpmndi:BPMNLabel><dc:Bounds x="386" y="3247" width="130" height="46"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="rev_108_di" bpmnElement="rev_108"><dc:Bounds x="433" y="3414" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="396" y="3454" width="110" height="44"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="end_109_di" bpmnElement="end_109"><dc:Bounds x="566" y="3304" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="529" y="3344" width="110" height="44"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNEdge id="Flow_99_di" bpmnElement="Flow_99"><di:waypoint x="176" y="3322"/><di:waypoint x="216" y="3322"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_100_di" bpmnElement="Flow_100"><di:waypoint x="386" y="3322"/><di:waypoint x="426" y="3322"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_101_di" bpmnElement="Flow_101"><di:waypoint x="451" y="3347"/><di:waypoint x="451" y="3414"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_102_di" bpmnElement="Flow_102"><di:waypoint x="476" y="3322"/><di:waypoint x="566" y="3322"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNShape id="sta_110_di" bpmnElement="sta_110"><dc:Bounds x="140" y="3635" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="88" y="3675" width="140" height="44"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="tas_111_di" bpmnElement="tas_111"><dc:Bounds x="216" y="3611" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="xgw_112_di" bpmnElement="xgw_112" isMarkerVisible="true"><dc:Bounds x="426" y="3628" width="50" height="50"/><bpmndi:BPMNLabel><dc:Bounds x="386" y="3578" width="130" height="46"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="rev_113_di" bpmnElement="rev_113"><dc:Bounds x="433" y="3745" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="396" y="3785" width="110" height="44"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="tas_114_di" bpmnElement="tas_114"><dc:Bounds x="566" y="3611" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="xgw_115_di" bpmnElement="xgw_115" isMarkerVisible="true"><dc:Bounds x="776" y="3628" width="50" height="50"/><bpmndi:BPMNLabel><dc:Bounds x="736" y="3578" width="130" height="46"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="tas_116_di" bpmnElement="tas_116"><dc:Bounds x="866" y="3611" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="xgw_117_di" bpmnElement="xgw_117" isMarkerVisible="true"><dc:Bounds x="1076" y="3628" width="50" height="50"/><bpmndi:BPMNLabel><dc:Bounds x="1036" y="3578" width="130" height="46"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="xgw_118_di" bpmnElement="xgw_118" isMarkerVisible="true"><dc:Bounds x="1166" y="3628" width="50" height="50"/><bpmndi:BPMNLabel><dc:Bounds x="1126" y="3578" width="130" height="46"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="tas_119_di" bpmnElement="tas_119"><dc:Bounds x="1256" y="3611" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="tas_120_di" bpmnElement="tas_120"><dc:Bounds x="1231" y="3741" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="tas_121_di" bpmnElement="tas_121"><dc:Bounds x="1441" y="3741" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="tas_122_di" bpmnElement="tas_122"><dc:Bounds x="1651" y="3741" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="tas_123_di" bpmnElement="tas_123"><dc:Bounds x="1861" y="3741" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="xgw_124_di" bpmnElement="xgw_124" isMarkerVisible="true"><dc:Bounds x="2071" y="3628" width="50" height="50"/><bpmndi:BPMNLabel><dc:Bounds x="2031" y="3578" width="130" height="46"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="end_125_di" bpmnElement="end_125"><dc:Bounds x="2161" y="3635" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="2124" y="3675" width="110" height="44"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNEdge id="Flow_103_di" bpmnElement="Flow_103"><di:waypoint x="176" y="3653"/><di:waypoint x="216" y="3653"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_104_di" bpmnElement="Flow_104"><di:waypoint x="386" y="3653"/><di:waypoint x="426" y="3653"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_105_di" bpmnElement="Flow_105"><di:waypoint x="451" y="3678"/><di:waypoint x="451" y="3745"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_106_di" bpmnElement="Flow_106"><di:waypoint x="476" y="3653"/><di:waypoint x="566" y="3653"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_107_di" bpmnElement="Flow_107"><di:waypoint x="736" y="3653"/><di:waypoint x="776" y="3653"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_108_di" bpmnElement="Flow_108"><di:waypoint x="826" y="3653"/><di:waypoint x="866" y="3653"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_109_di" bpmnElement="Flow_109"><di:waypoint x="1036" y="3653"/><di:waypoint x="1076" y="3653"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_110_di" bpmnElement="Flow_110"><di:waypoint x="801" y="3678"/><di:waypoint x="801" y="3735"/><di:waypoint x="1101" y="3735"/><di:waypoint x="1101" y="3678"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_111_di" bpmnElement="Flow_111"><di:waypoint x="1126" y="3653"/><di:waypoint x="1166" y="3653"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_112_di" bpmnElement="Flow_112"><di:waypoint x="1216" y="3653"/><di:waypoint x="1256" y="3653"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_113_di" bpmnElement="Flow_113"><di:waypoint x="1191" y="3678"/><di:waypoint x="1191" y="3783"/><di:waypoint x="1231" y="3783"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_114_di" bpmnElement="Flow_114"><di:waypoint x="1401" y="3783"/><di:waypoint x="1441" y="3783"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_115_di" bpmnElement="Flow_115"><di:waypoint x="1611" y="3783"/><di:waypoint x="1651" y="3783"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_116_di" bpmnElement="Flow_116"><di:waypoint x="1821" y="3783"/><di:waypoint x="1861" y="3783"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_117_di" bpmnElement="Flow_117"><di:waypoint x="1426" y="3653"/><di:waypoint x="2071" y="3653"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_118_di" bpmnElement="Flow_118"><di:waypoint x="2031" y="3783"/><di:waypoint x="2096" y="3783"/><di:waypoint x="2096" y="3678"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_119_di" bpmnElement="Flow_119"><di:waypoint x="2121" y="3653"/><di:waypoint x="2161" y="3653"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNShape id="sta_126_di" bpmnElement="sta_126"><dc:Bounds x="140" y="3933" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="88" y="3973" width="140" height="44"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="tas_127_di" bpmnElement="tas_127"><dc:Bounds x="216" y="3909" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="tas_128_di" bpmnElement="tas_128"><dc:Bounds x="426" y="3909" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="end_129_di" bpmnElement="end_129"><dc:Bounds x="636" y="3933" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="599" y="3973" width="110" height="44"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNEdge id="Flow_120_di" bpmnElement="Flow_120"><di:waypoint x="176" y="3951"/><di:waypoint x="216" y="3951"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_121_di" bpmnElement="Flow_121"><di:waypoint x="386" y="3951"/><di:waypoint x="426" y="3951"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_122_di" bpmnElement="Flow_122"><di:waypoint x="596" y="3951"/><di:waypoint x="636" y="3951"/></bpmndi:BPMNEdge>
+  </bpmndi:BPMNPlane></bpmndi:BPMNDiagram>
+</bpmn:definitions>

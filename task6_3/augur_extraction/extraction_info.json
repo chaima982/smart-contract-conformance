@@ -1,0 +1,33 @@
+{
+ "address": "0x75228DcE4D82566d93068A8D5d49435216551599",
+ "fromBlock": 5988149,
+ "toBlock": 6029358,
+ "blocks": 41210,
+ "deployment_block": 5926229,
+ "raw_logs": 9641,
+ "decoded": 9641,
+ "decoding_coverage": 1.0,
+ "events_per_name": {
+  "TokensTransferred": 6403,
+  "MarketCreated": 202,
+  "OrderFilled": 485,
+  "OrderCreated": 1115,
+  "TokensMinted": 766,
+  "InitialReportSubmitted": 32,
+  "OrderCanceled": 425,
+  "DisputeCrowdsourcerCreated": 5,
+  "DisputeCrowdsourcerContribution": 5,
+  "FeeWindowCreated": 1,
+  "DisputeCrowdsourcerCompleted": 5,
+  "TokensBurned": 117,
+  "FeeWindowRedeemed": 53,
+  "MarketFinalized": 4,
+  "InitialReporterRedeemed": 2,
+  "CompleteSetsSold": 4,
+  "TradingProceedsClaimed": 16,
+  "UniverseCreated": 1
+ },
+ "filled_orders": 404,
+ "created_orders": 1115,
+ "filled_with_creation_in_window": 324
+}

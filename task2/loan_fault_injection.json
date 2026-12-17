@@ -1,0 +1,137 @@
+{
+ "pm4py": "2.7.23.15",
+ "python": "3.12.16",
+ "seed": 2026,
+ "generated": {
+  "original_100/raw_model": {
+   "cases": 100,
+   "align_flagged": 100,
+   "replay_flagged": 100,
+   "rules_flagged": 100,
+   "log_fitness_align": 0.6364,
+   "precision_align": 0.75,
+   "log_fitness_replay": 0.875,
+   "rule_violations": {
+    "L1": 100,
+    "L5": 100
+   },
+   "variants": 2
+  },
+  "original_100/mapped_model": {
+   "cases": 100,
+   "align_flagged": 100,
+   "replay_flagged": 100,
+   "rules_flagged": 100,
+   "log_fitness_align": 0.6667,
+   "precision_align": 0.75,
+   "log_fitness_replay": 0.7778,
+   "rule_violations": {
+    "L1": 100,
+    "L5": 100
+   },
+   "variants": 2
+  },
+  "seed2026_all_paths/raw_model": {
+   "cases": 100,
+   "align_flagged": 100,
+   "replay_flagged": 100,
+   "rules_flagged": 100,
+   "log_fitness_align": 0.6767,
+   "precision_align": 0.75,
+   "log_fitness_replay": 0.875,
+   "rule_violations": {
+    "L1": 100,
+    "L4": 51,
+    "L5": 49
+   },
+   "variants": 6
+  },
+  "seed2026_all_paths/mapped_model": {
+   "cases": 100,
+   "align_flagged": 100,
+   "replay_flagged": 100,
+   "rules_flagged": 100,
+   "log_fitness_align": 0.6807,
+   "precision_align": 0.75,
+   "log_fitness_replay": 0.7478,
+   "rule_violations": {
+    "L1": 100,
+    "L4": 51,
+    "L5": 49
+   },
+   "variants": 6
+  }
+ },
+ "faults": [
+  {
+   "cases": 49,
+   "align_flagged": 0,
+   "replay_flagged": 0,
+   "rules_flagged": 0,
+   "fault": "clean (no fault)",
+   "log_fitness_align": 1.0,
+   "precision_align": 0.8,
+   "log_fitness_replay": 1.0
+  },
+  {
+   "cases": 49,
+   "align_flagged": 49,
+   "replay_flagged": 49,
+   "rules_flagged": 49,
+   "fault": "F1 swap: eligibility before a branch",
+   "log_fitness_align": 0.8333,
+   "precision_align": 0.75,
+   "log_fitness_replay": 0.8889
+  },
+  {
+   "cases": 49,
+   "align_flagged": 49,
+   "replay_flagged": 49,
+   "rules_flagged": 49,
+   "fault": "F2 skip task: Appraise Property removed",
+   "log_fitness_align": 0.9091,
+   "precision_align": 0.5,
+   "log_fitness_replay": 0.875
+  },
+  {
+   "cases": 49,
+   "align_flagged": 49,
+   "replay_flagged": 49,
+   "rules_flagged": 49,
+   "fault": "F3 duplicate: Assess Loan Risk emitted twice",
+   "log_fitness_align": 0.9231,
+   "precision_align": 0.7841409691629956,
+   "log_fitness_replay": 0.9
+  },
+  {
+   "cases": 49,
+   "align_flagged": 49,
+   "replay_flagged": 49,
+   "rules_flagged": 49,
+   "fault": "F4 missing end: Loan app accepted removed",
+   "log_fitness_align": 0.9091,
+   "precision_align": 0.875,
+   "log_fitness_replay": 0.875
+  },
+  {
+   "cases": 49,
+   "align_flagged": 49,
+   "replay_flagged": 49,
+   "rules_flagged": 49,
+   "fault": "F5 swap: confirmation before request",
+   "log_fitness_align": 0.8333,
+   "precision_align": 0.7142857142857143,
+   "log_fitness_replay": 0.8889
+  },
+  {
+   "cases": 49,
+   "align_flagged": 49,
+   "replay_flagged": 49,
+   "rules_flagged": 49,
+   "fault": "F6 guard removed: accepted without confirmation",
+   "log_fitness_align": 0.9091,
+   "precision_align": 0.75,
+   "log_fitness_replay": 0.875
+  }
+ ]
+}

@@ -1,0 +1,2 @@
+﻿status,raw_events,decoded_events,matched_events,raw_not_decoded,decoded_without_raw,raw_duplicates,decoded_duplicates,invalid_identifiers,coverage
+CONSISTENT,9641,9641,9641,0,0,0,0,0,1.0

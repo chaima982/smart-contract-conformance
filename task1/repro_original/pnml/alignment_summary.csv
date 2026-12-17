@@ -1,0 +1,6 @@
+Metric,Value,Interpretation,Assessment
+Trace conformance (perfect traces),100.0 %,41 of 41 traces without any deviations,Very good
+Average trace fitness,100.0 %,Mean fitness across traces,Very good
+Overall log fitness,99.9 %,Share of the log replayed by the model,Very good
+Precision,60.0 %,Share of model behavior observed in the log,Moderate
+F-measure (fitness + precision),75.0 %,Harmonic mean of fitness and precision,Moderate

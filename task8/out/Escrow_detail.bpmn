@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" id="Definitions_1" targetNamespace="http://sol2bpmn/generated">
+  <bpmn:error id="Error_Revert" name="Revert" errorCode="REVERT"/>
+  <bpmn:collaboration id="Collaboration_1"><bpmn:participant id="Participant_1" name="Escrow" processRef="Process_1"/></bpmn:collaboration>
+  <bpmn:process id="Process_1" name="Escrow" isExecutable="false">
+    <bpmn:laneSet id="LaneSet_1">
+      <bpmn:lane id="Lane_1" name="deposit(address)"><bpmn:flowNodeRef>sta_1</bpmn:flowNodeRef><bpmn:flowNodeRef>xgw_2</bpmn:flowNodeRef><bpmn:flowNodeRef>rev_3</bpmn:flowNodeRef><bpmn:flowNodeRef>tas_4</bpmn:flowNodeRef><bpmn:flowNodeRef>tas_5</bpmn:flowNodeRef><bpmn:flowNodeRef>ser_6</bpmn:flowNodeRef><bpmn:flowNodeRef>end_7</bpmn:flowNodeRef></bpmn:lane>
+      <bpmn:lane id="Lane_2" name="withdraw(address payable)"><bpmn:flowNodeRef>sta_8</bpmn:flowNodeRef><bpmn:flowNodeRef>xgw_9</bpmn:flowNodeRef><bpmn:flowNodeRef>rev_10</bpmn:flowNodeRef><bpmn:flowNodeRef>tas_11</bpmn:flowNodeRef><bpmn:flowNodeRef>tas_12</bpmn:flowNodeRef><bpmn:flowNodeRef>ser_13</bpmn:flowNodeRef><bpmn:flowNodeRef>ser_14</bpmn:flowNodeRef><bpmn:flowNodeRef>end_15</bpmn:flowNodeRef></bpmn:lane>
+    </bpmn:laneSet>
+    <bpmn:startEvent id="sta_1" name="deposit(address) [payable]"><bpmn:outgoing>Flow_1</bpmn:outgoing></bpmn:startEvent>
+    <bpmn:exclusiveGateway id="xgw_2" name="Modifier onlyOwner"><bpmn:incoming>Flow_1</bpmn:incoming><bpmn:outgoing>Flow_2</bpmn:outgoing><bpmn:outgoing>Flow_3</bpmn:outgoing></bpmn:exclusiveGateway>
+    <bpmn:endEvent id="rev_3" name="Revert (onlyOwner)"><bpmn:incoming>Flow_2</bpmn:incoming><bpmn:errorEventDefinition errorRef="Error_Revert"/></bpmn:endEvent>
+    <bpmn:task id="tas_4" name="uint256 amount = msg.value"><bpmn:incoming>Flow_3</bpmn:incoming><bpmn:outgoing>Flow_4</bpmn:outgoing></bpmn:task>
+    <bpmn:task id="tas_5" name="_deposits[payee] += amount"><bpmn:incoming>Flow_4</bpmn:incoming><bpmn:outgoing>Flow_5</bpmn:outgoing></bpmn:task>
+    <bpmn:serviceTask id="ser_6" name="Deposited"><bpmn:incoming>Flow_5</bpmn:incoming><bpmn:outgoing>Flow_6</bpmn:outgoing></bpmn:serviceTask>
+    <bpmn:endEvent id="end_7" name="Transaction réussie"><bpmn:incoming>Flow_6</bpmn:incoming></bpmn:endEvent>
+    <bpmn:sequenceFlow id="Flow_1" sourceRef="sta_1" targetRef="xgw_2"/>
+    <bpmn:sequenceFlow id="Flow_2" sourceRef="xgw_2" targetRef="rev_3" name="Non"/>
+    <bpmn:sequenceFlow id="Flow_3" sourceRef="xgw_2" targetRef="tas_4" name="Oui"/>
+    <bpmn:sequenceFlow id="Flow_4" sourceRef="tas_4" targetRef="tas_5"/>
+    <bpmn:sequenceFlow id="Flow_5" sourceRef="tas_5" targetRef="ser_6"/>
+    <bpmn:sequenceFlow id="Flow_6" sourceRef="ser_6" targetRef="end_7"/>
+    <bpmn:startEvent id="sta_8" name="withdraw(address payable)"><bpmn:outgoing>Flow_7</bpmn:outgoing></bpmn:startEvent>
+    <bpmn:exclusiveGateway id="xgw_9" name="Modifier onlyOwner"><bpmn:incoming>Flow_7</bpmn:incoming><bpmn:outgoing>Flow_8</bpmn:outgoing><bpmn:outgoing>Flow_9</bpmn:outgoing></bpmn:exclusiveGateway>
+    <bpmn:endEvent id="rev_10" name="Revert (onlyOwner)"><bpmn:incoming>Flow_8</bpmn:incoming><bpmn:errorEventDefinition errorRef="Error_Revert"/></bpmn:endEvent>
+    <bpmn:task id="tas_11" name="uint256 payment = _deposits[payee]"><bpmn:incoming>Flow_9</bpmn:incoming><bpmn:outgoing>Flow_10</bpmn:outgoing></bpmn:task>
+    <bpmn:task id="tas_12" name="_deposits[payee] = 0"><bpmn:incoming>Flow_10</bpmn:incoming><bpmn:outgoing>Flow_11</bpmn:outgoing></bpmn:task>
+    <bpmn:serviceTask id="ser_13" name="payee.sendValue(payment)"><bpmn:incoming>Flow_11</bpmn:incoming><bpmn:outgoing>Flow_12</bpmn:outgoing></bpmn:serviceTask>
+    <bpmn:serviceTask id="ser_14" name="Withdrawn"><bpmn:incoming>Flow_12</bpmn:incoming><bpmn:outgoing>Flow_13</bpmn:outgoing></bpmn:serviceTask>
+    <bpmn:endEvent id="end_15" name="Transaction réussie"><bpmn:incoming>Flow_13</bpmn:incoming></bpmn:endEvent>
+    <bpmn:sequenceFlow id="Flow_7" sourceRef="sta_8" targetRef="xgw_9"/>
+    <bpmn:sequenceFlow id="Flow_8" sourceRef="xgw_9" targetRef="rev_10" name="Non"/>
+    <bpmn:sequenceFlow id="Flow_9" sourceRef="xgw_9" targetRef="tas_11" name="Oui"/>
+    <bpmn:sequenceFlow id="Flow_10" sourceRef="tas_11" targetRef="tas_12"/>
+    <bpmn:sequenceFlow id="Flow_11" sourceRef="tas_12" targetRef="ser_13"/>
+    <bpmn:sequenceFlow id="Flow_12" sourceRef="ser_13" targetRef="ser_14"/>
+    <bpmn:sequenceFlow id="Flow_13" sourceRef="ser_14" targetRef="end_15"/>
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="BPMNDiagram_1"><bpmndi:BPMNPlane id="BPMNPlane_1" bpmnElement="Collaboration_1">
+    <bpmndi:BPMNShape id="Participant_1_di" bpmnElement="Participant_1" isHorizontal="true"><dc:Bounds x="40" y="40" width="1312" height="662"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="Lane_1_di" bpmnElement="Lane_1" isHorizontal="true"><dc:Bounds x="70" y="40" width="1282" height="331"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="Lane_2_di" bpmnElement="Lane_2" isHorizontal="true"><dc:Bounds x="70" y="371" width="1282" height="331"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="sta_1_di" bpmnElement="sta_1"><dc:Bounds x="140" y="137" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="88" y="177" width="140" height="44"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="xgw_2_di" bpmnElement="xgw_2" isMarkerVisible="true"><dc:Bounds x="216" y="130" width="50" height="50"/><bpmndi:BPMNLabel><dc:Bounds x="176" y="80" width="130" height="46"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="rev_3_di" bpmnElement="rev_3"><dc:Bounds x="223" y="247" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="186" y="287" width="110" height="44"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="tas_4_di" bpmnElement="tas_4"><dc:Bounds x="356" y="113" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="tas_5_di" bpmnElement="tas_5"><dc:Bounds x="566" y="113" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="ser_6_di" bpmnElement="ser_6"><dc:Bounds x="776" y="113" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="end_7_di" bpmnElement="end_7"><dc:Bounds x="986" y="137" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="949" y="177" width="110" height="44"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNEdge id="Flow_1_di" bpmnElement="Flow_1"><di:waypoint x="176" y="155"/><di:waypoint x="216" y="155"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_2_di" bpmnElement="Flow_2"><di:waypoint x="241" y="180"/><di:waypoint x="241" y="247"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_3_di" bpmnElement="Flow_3"><di:waypoint x="266" y="155"/><di:waypoint x="356" y="155"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_4_di" bpmnElement="Flow_4"><di:waypoint x="526" y="155"/><di:waypoint x="566" y="155"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_5_di" bpmnElement="Flow_5"><di:waypoint x="736" y="155"/><di:waypoint x="776" y="155"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_6_di" bpmnElement="Flow_6"><di:waypoint x="946" y="155"/><di:waypoint x="986" y="155"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNShape id="sta_8_di" bpmnElement="sta_8"><dc:Bounds x="140" y="468" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="88" y="508" width="140" height="44"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="xgw_9_di" bpmnElement="xgw_9" isMarkerVisible="true"><dc:Bounds x="216" y="461" width="50" height="50"/><bpmndi:BPMNLabel><dc:Bounds x="176" y="411" width="130" height="46"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="rev_10_di" bpmnElement="rev_10"><dc:Bounds x="223" y="578" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="186" y="618" width="110" height="44"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="tas_11_di" bpmnElement="tas_11"><dc:Bounds x="356" y="444" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="tas_12_di" bpmnElement="tas_12"><dc:Bounds x="566" y="444" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="ser_13_di" bpmnElement="ser_13"><dc:Bounds x="776" y="444" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="ser_14_di" bpmnElement="ser_14"><dc:Bounds x="986" y="444" width="170" height="84"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="end_15_di" bpmnElement="end_15"><dc:Bounds x="1196" y="468" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="1159" y="508" width="110" height="44"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNEdge id="Flow_7_di" bpmnElement="Flow_7"><di:waypoint x="176" y="486"/><di:waypoint x="216" y="486"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_8_di" bpmnElement="Flow_8"><di:waypoint x="241" y="511"/><di:waypoint x="241" y="578"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_9_di" bpmnElement="Flow_9"><di:waypoint x="266" y="486"/><di:waypoint x="356" y="486"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_10_di" bpmnElement="Flow_10"><di:waypoint x="526" y="486"/><di:waypoint x="566" y="486"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_11_di" bpmnElement="Flow_11"><di:waypoint x="736" y="486"/><di:waypoint x="776" y="486"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_12_di" bpmnElement="Flow_12"><di:waypoint x="946" y="486"/><di:waypoint x="986" y="486"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_13_di" bpmnElement="Flow_13"><di:waypoint x="1156" y="486"/><di:waypoint x="1196" y="486"/></bpmndi:BPMNEdge>
+  </bpmndi:BPMNPlane></bpmndi:BPMNDiagram>
+</bpmn:definitions>

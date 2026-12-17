@@ -1,0 +1,23 @@
+{
+ "seed": 2026,
+ "n": 100,
+ "scenarios": {
+  "eligible_confirm": 49,
+  "not_eligible": 28,
+  "eligible_decline": 23
+ },
+ "stuck": 51,
+ "variants": {
+  "eligible_confirm : 1>2>16>2048>4>64>8": 18,
+  "not_eligible : 1>4>16>2": 13,
+  "eligible_confirm : 1>4>16>2048>2>64>8": 31,
+  "eligible_decline : 1>2>16>2048>4>8": 7,
+  "not_eligible : 1>2>16>4": 15,
+  "eligible_decline : 1>4>16>2048>2>8": 16
+ },
+ "versions": {
+  "node": "v22.23.5",
+  "solc": "0.4.26+commit.4563c3fc.Emscripten.clang",
+  "ganache": "7.9.2"
+ }
+}

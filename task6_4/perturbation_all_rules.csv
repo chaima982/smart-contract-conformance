@@ -1,0 +1,8 @@
+case,expected_violation,violated_rules,control_rule,control_status,as_expected
+P0 clean: created then filled,none,none,R5,COMPLIANT,True
+P1 created with amount 0,R1,R1,R4,COMPLIANT,True
+P2 filled with amountFilled 0,R2,R2,R5,COMPLIANT,True
+P3 canceled without refund,R3,R3,R6,COMPLIANT,True
+P4 created twice,R4,R4,R1,COMPLIANT,True
+P5 filled without creation,R5,R5,R2,COMPLIANT,True
+P6 canceled without creation,R6,R6,R3,COMPLIANT,True

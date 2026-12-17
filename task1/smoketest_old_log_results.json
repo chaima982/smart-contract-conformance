@@ -1,0 +1,95 @@
+{
+ "csv": "auction_logs.csv",
+ "pm4py": "2.7.23.15",
+ "traces": 41,
+ "multi_event_traces": 0,
+ "events": 41,
+ "left_truncated_traces": 22,
+ "variants_multi": {},
+ "results": {
+  "permissive/all": {
+   "traces": 41,
+   "fitting": 41,
+   "avg_trace_fitness": 1.0,
+   "log_fitness": 0.9992,
+   "precision": 0.6,
+   "F": 0.7498
+  },
+  "permissive/without_left_truncated": {
+   "traces": 19,
+   "fitting": 19,
+   "avg_trace_fitness": 1.0,
+   "log_fitness": 0.9993,
+   "precision": 0.2,
+   "F": 0.3333
+  },
+  "state_rule/all": {
+   "traces": 41,
+   "fitting": 19,
+   "avg_trace_fitness": 0.4634,
+   "log_fitness": 0.4634,
+   "precision": 0.3333,
+   "F": 0.3877
+  },
+  "state_rule/without_left_truncated": {
+   "traces": 19,
+   "fitting": 19,
+   "avg_trace_fitness": 1.0,
+   "log_fitness": 0.9999,
+   "precision": 0.3333,
+   "F": 0.5
+  },
+  "empty_trace_on_permissive": {
+   "fitness": 0,
+   "cost": 1,
+   "visible_steps": 0
+  }
+ },
+ "fault_injection": [
+  {
+   "fault": "clean",
+   "traces": 0,
+   "permissive_flagged": 0,
+   "permissive_avg_fitness": NaN,
+   "state_rule_flagged": 0,
+   "state_rule_avg_fitness": NaN,
+   "rules_flagged": 0
+  },
+  {
+   "fault": "F1 sale/cancel before creation (swap)",
+   "traces": 0,
+   "permissive_flagged": 0,
+   "permissive_avg_fitness": NaN,
+   "state_rule_flagged": 0,
+   "state_rule_avg_fitness": NaN,
+   "rules_flagged": 0
+  },
+  {
+   "fault": "F2 creation removed",
+   "traces": 0,
+   "permissive_flagged": 0,
+   "permissive_avg_fitness": NaN,
+   "state_rule_flagged": 0,
+   "state_rule_avg_fitness": NaN,
+   "rules_flagged": 0
+  },
+  {
+   "fault": "F3 creation duplicated",
+   "traces": 0,
+   "permissive_flagged": 0,
+   "permissive_avg_fitness": NaN,
+   "state_rule_flagged": 0,
+   "state_rule_avg_fitness": NaN,
+   "rules_flagged": 0
+  },
+  {
+   "fault": "F4 end event duplicated",
+   "traces": 0,
+   "permissive_flagged": 0,
+   "permissive_avg_fitness": NaN,
+   "state_rule_flagged": 0,
+   "state_rule_avg_fitness": NaN,
+   "rules_flagged": 0
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "pm4py": "2.7.23.15",
+ "python": "3.12.16",
+ "pandas": "3.1.2",
+ "transitions": [
+  [
+   "Task_1n2g1ih",
+   "Appraise Property"
+  ],
+  [
+   "Task_1ggq6sf",
+   "Assess Elegibility"
+  ],
+  [
+   "Task_1aqv42f",
+   "Assess Loan Risk"
+  ],
+  [
+   "Task_15lfaes",
+   "Confirm Acceptance"
+  ],
+  [
+   "Task_06xlgcp",
+   "Enter Loan Application"
+  ],
+  [
+   "sfl_SequenceFlow_0jigqn5",
+   null
+  ],
+  [
+   "sfl_SequenceFlow_04nl5rk",
+   null
+  ],
+  [
+   "EndEvent_1ubxmre",
+   null
+  ],
+  [
+   "sfl_SequenceFlow_0vbi21y",
+   null
+  ]
+ ],
+ "labelled_reachable": {
+  "Appraise Property": false,
+  "Assess Elegibility": false,
+  "Assess Loan Risk": false,
+  "Confirm Acceptance": false,
+  "Enter Loan Application": false
+ },
+ "final_marking_reachable": null,
+ "reachability_states": 9,
+ "mapped_event_transitions": [
+  "Appraise Property",
+  "Assess Elegibility",
+  "Assess Loan Risk",
+  "Confirm Acceptance",
+  "Enter Loan Application",
+  "Loan app rejected"
+ ],
+ "results": [
+  {
+   "log": "original log (100 cases, PM4Py mapped model)",
+   "cases": 100,
+   "variants": 2,
+   "log_fitness": 0.6667,
+   "avg_trace_fitness": 0.6667,
+   "fitting_traces": 0,
+   "precision_alignments": 0.75,
+   "variant_counts": {
+    "Enter Loan Application>Appraise Property>Assess Elegibility>Confirmation request sent>Assess Loan Risk>Loan app accepted>Confirm Acceptance": 58,
+    "Enter Loan Application>Assess Loan Risk>Assess Elegibility>Confirmation request sent>Appraise Property>Loan app accepted>Confirm Acceptance": 42
+   }
+  },
+  {
+   "log": "new log seed 2026 (all paths, mapped model)",
+   "cases": 100,
+   "variants": 6,
+   "log_fitness": 0.6807,
+   "avg_trace_fitness": 0.6806,
+   "fitting_traces": 0,
+   "precision_alignments": 0.75,
+   "variant_counts": {
+    "Enter Loan Application>Appraise Property>Assess Elegibility>Confirmation request sent>Assess Loan Risk>Loan app accepted>Confirm Acceptance": 31,
+    "Enter Loan Application>Assess Loan Risk>Assess Elegibility>Confirmation request sent>Appraise Property>Loan app accepted>Confirm Acceptance": 18,
+    "Enter Loan Application>Appraise Property>Assess Elegibility>Confirmation request sent>Assess Loan Risk>Confirm Acceptance": 16,
+    "Enter Loan Application>Assess Loan Risk>Assess Elegibility>Appraise Property": 15,
+    "Enter Loan Application>Appraise Property>Assess Elegibility>Assess Loan Risk": 13,
+    "Enter Loan Application>Assess Loan Risk>Assess Elegibility>Confirmation request sent>Appraise Property>Confirm Acceptance": 7
+   }
+  }
+ ],
+ "order_evidence": {
+  "cases_with_eligibility": 100,
+  "eligibility_tx_follows_exactly_one_completed_branch": 100
+ },
+ "final_markings": [
+  [
+   "eligible_confirm",
+   "none",
+   49
+  ],
+  [
+   "eligible_decline",
+   "to rejected",
+   23
+  ],
+  [
+   "not_eligible",
+   "not eligible",
+   28
+  ]
+ ]
+}

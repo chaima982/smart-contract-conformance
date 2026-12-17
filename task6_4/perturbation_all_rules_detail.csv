@@ -1,0 +1,43 @@
+case,rule,status,reason
+P0 clean: created then filled,R1,COMPLIANT,
+P0 clean: created then filled,R2,COMPLIANT,
+P0 clean: created then filled,R3,NOT APPLICABLE,No event covered by this rule exists for this order.
+P0 clean: created then filled,R4,COMPLIANT,
+P0 clean: created then filled,R5,COMPLIANT,
+P0 clean: created then filled,R6,NOT APPLICABLE,No event covered by this rule exists for this order.
+P1 created with amount 0,R1,NON-COMPLIANT,OrderCreated must have a positive value for: amount
+P1 created with amount 0,R2,NOT APPLICABLE,No event covered by this rule exists for this order.
+P1 created with amount 0,R3,NOT APPLICABLE,No event covered by this rule exists for this order.
+P1 created with amount 0,R4,COMPLIANT,
+P1 created with amount 0,R5,NOT APPLICABLE,No event covered by this rule exists for this order.
+P1 created with amount 0,R6,NOT APPLICABLE,No event covered by this rule exists for this order.
+P2 filled with amountFilled 0,R1,COMPLIANT,
+P2 filled with amountFilled 0,R2,NON-COMPLIANT,OrderFilled must have a positive value for: amountFilled
+P2 filled with amountFilled 0,R3,NOT APPLICABLE,No event covered by this rule exists for this order.
+P2 filled with amountFilled 0,R4,COMPLIANT,
+P2 filled with amountFilled 0,R5,COMPLIANT,
+P2 filled with amountFilled 0,R6,NOT APPLICABLE,No event covered by this rule exists for this order.
+P3 canceled without refund,R1,COMPLIANT,
+P3 canceled without refund,R2,NOT APPLICABLE,No event covered by this rule exists for this order.
+P3 canceled without refund,R3,NON-COMPLIANT,"OrderCanceled must have at least one positive refund among: tokenRefund, sharesRefund."
+P3 canceled without refund,R4,COMPLIANT,
+P3 canceled without refund,R5,NOT APPLICABLE,No event covered by this rule exists for this order.
+P3 canceled without refund,R6,COMPLIANT,
+P4 created twice,R1,COMPLIANT,
+P4 created twice,R2,NOT APPLICABLE,No event covered by this rule exists for this order.
+P4 created twice,R3,NOT APPLICABLE,No event covered by this rule exists for this order.
+P4 created twice,R4,NON-COMPLIANT,OrderCreated occurs 2 times for this orderId.
+P4 created twice,R5,NOT APPLICABLE,No event covered by this rule exists for this order.
+P4 created twice,R6,NOT APPLICABLE,No event covered by this rule exists for this order.
+P5 filled without creation,R1,NOT APPLICABLE,No event covered by this rule exists for this order.
+P5 filled without creation,R2,COMPLIANT,
+P5 filled without creation,R3,NOT APPLICABLE,No event covered by this rule exists for this order.
+P5 filled without creation,R4,NOT APPLICABLE,No event covered by this rule exists for this order.
+P5 filled without creation,R5,NON-COMPLIANT,OrderFilled is not preceded by OrderCreated in this complete order trace.
+P5 filled without creation,R6,NOT APPLICABLE,No event covered by this rule exists for this order.
+P6 canceled without creation,R1,NOT APPLICABLE,No event covered by this rule exists for this order.
+P6 canceled without creation,R2,NOT APPLICABLE,No event covered by this rule exists for this order.
+P6 canceled without creation,R3,COMPLIANT,
+P6 canceled without creation,R4,NOT APPLICABLE,No event covered by this rule exists for this order.
+P6 canceled without creation,R5,NOT APPLICABLE,No event covered by this rule exists for this order.
+P6 canceled without creation,R6,NON-COMPLIANT,OrderCanceled is not preceded by OrderCreated in this complete order trace.

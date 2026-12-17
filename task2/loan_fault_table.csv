@@ -1,0 +1,8 @@
+fault,cases,alignment_flags,replay_flags,rule_flags,align_log_fitness,replay_log_fitness
+clean (no fault),49,0,0,0,1.0,1.0
+F1 swap: eligibility before a branch,49,49,49,49,0.8333,0.8889
+F2 skip task: Appraise Property removed,49,49,49,49,0.9091,0.875
+F3 duplicate: Assess Loan Risk emitted twice,49,49,49,49,0.9231,0.9
+F4 missing end: Loan app accepted removed,49,49,49,49,0.9091,0.875
+F5 swap: confirmation before request,49,49,49,49,0.8333,0.8889
+F6 guard removed: accepted without confirmation,49,49,49,49,0.9091,0.875

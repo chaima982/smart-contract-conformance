@@ -1,0 +1,1003 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<pnml>
+  <net id="" type="http://www.pnml.org/version-2009/grammar/pnmlcoremodel">
+    <name>
+      <text></text>
+    </name>
+    <page id="n0">
+      <place id="exi_xgw_99">
+        <name>
+          <text>exi_xgw_99</text>
+        </name>
+      </place>
+      <place id="ent_tas_91">
+        <name>
+          <text>ent_tas_91</text>
+        </name>
+      </place>
+      <place id="ent_sen_73">
+        <name>
+          <text>ent_sen_73</text>
+        </name>
+      </place>
+      <place id="exi_xgw_96">
+        <name>
+          <text>exi_xgw_96</text>
+        </name>
+      </place>
+      <place id="exi_xgw_33">
+        <name>
+          <text>exi_xgw_33</text>
+        </name>
+      </place>
+      <place id="ent_tas_25">
+        <name>
+          <text>ent_tas_25</text>
+        </name>
+      </place>
+      <place id="ent_xgw_80">
+        <name>
+          <text>ent_xgw_80</text>
+        </name>
+      </place>
+      <place id="ent_ser_102">
+        <name>
+          <text>ent_ser_102</text>
+        </name>
+      </place>
+      <place id="ent_tas_69">
+        <name>
+          <text>ent_tas_69</text>
+        </name>
+      </place>
+      <place id="exi_xgw_118">
+        <name>
+          <text>exi_xgw_118</text>
+        </name>
+      </place>
+      <place id="exi_xgw_87">
+        <name>
+          <text>exi_xgw_87</text>
+        </name>
+      </place>
+      <place id="exi_xgw_94">
+        <name>
+          <text>exi_xgw_94</text>
+        </name>
+      </place>
+      <place id="exi_xgw_12">
+        <name>
+          <text>exi_xgw_12</text>
+        </name>
+      </place>
+      <place id="ent_tas_55">
+        <name>
+          <text>ent_tas_55</text>
+        </name>
+      </place>
+      <place id="source">
+        <name>
+          <text>source</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="ent_xgw_61">
+        <name>
+          <text>ent_xgw_61</text>
+        </name>
+      </place>
+      <place id="ent_tas_47">
+        <name>
+          <text>ent_tas_47</text>
+        </name>
+      </place>
+      <place id="exi_xgw_59">
+        <name>
+          <text>exi_xgw_59</text>
+        </name>
+      </place>
+      <place id="ent_tas_51">
+        <name>
+          <text>ent_tas_51</text>
+        </name>
+      </place>
+      <place id="ent_tas_122">
+        <name>
+          <text>ent_tas_122</text>
+        </name>
+      </place>
+      <place id="ent_tas_79">
+        <name>
+          <text>ent_tas_79</text>
+        </name>
+      </place>
+      <place id="ent_xgw_124">
+        <name>
+          <text>ent_xgw_124</text>
+        </name>
+      </place>
+      <place id="ent_tas_74">
+        <name>
+          <text>ent_tas_74</text>
+        </name>
+      </place>
+      <place id="ent_tas_121">
+        <name>
+          <text>ent_tas_121</text>
+        </name>
+      </place>
+      <place id="exi_xgw_112">
+        <name>
+          <text>exi_xgw_112</text>
+        </name>
+      </place>
+      <place id="exi_xgw_22">
+        <name>
+          <text>exi_xgw_22</text>
+        </name>
+      </place>
+      <place id="exi_xgw_63">
+        <name>
+          <text>exi_xgw_63</text>
+        </name>
+      </place>
+      <place id="exi_xgw_5">
+        <name>
+          <text>exi_xgw_5</text>
+        </name>
+      </place>
+      <place id="exi_xgw_67">
+        <name>
+          <text>exi_xgw_67</text>
+        </name>
+      </place>
+      <place id="exi_xgw_77">
+        <name>
+          <text>exi_xgw_77</text>
+        </name>
+      </place>
+      <place id="ent_xgw_9">
+        <name>
+          <text>ent_xgw_9</text>
+        </name>
+      </place>
+      <place id="exi_xgw_84">
+        <name>
+          <text>exi_xgw_84</text>
+        </name>
+      </place>
+      <place id="ent_tas_128">
+        <name>
+          <text>ent_tas_128</text>
+        </name>
+      </place>
+      <place id="sink">
+        <name>
+          <text>sink</text>
+        </name>
+      </place>
+      <place id="ent_tas_66">
+        <name>
+          <text>ent_tas_66</text>
+        </name>
+      </place>
+      <place id="ent_tas_75">
+        <name>
+          <text>ent_tas_75</text>
+        </name>
+      </place>
+      <place id="ent_ser_90">
+        <name>
+          <text>ent_ser_90</text>
+        </name>
+      </place>
+      <place id="exi_xgw_28">
+        <name>
+          <text>exi_xgw_28</text>
+        </name>
+      </place>
+      <place id="ent_tas_17">
+        <name>
+          <text>ent_tas_17</text>
+        </name>
+      </place>
+      <place id="exi_xgw_42">
+        <name>
+          <text>exi_xgw_42</text>
+        </name>
+      </place>
+      <place id="exi_xgw_38">
+        <name>
+          <text>exi_xgw_38</text>
+        </name>
+      </place>
+      <place id="exi_xgw_7">
+        <name>
+          <text>exi_xgw_7</text>
+        </name>
+      </place>
+      <place id="exi_xgw_44">
+        <name>
+          <text>exi_xgw_44</text>
+        </name>
+      </place>
+      <place id="ent_sen_70">
+        <name>
+          <text>ent_sen_70</text>
+        </name>
+      </place>
+      <place id="exi_xgw_115">
+        <name>
+          <text>exi_xgw_115</text>
+        </name>
+      </place>
+      <place id="exi_xgw_20">
+        <name>
+          <text>exi_xgw_20</text>
+        </name>
+      </place>
+      <place id="exi_xgw_14">
+        <name>
+          <text>exi_xgw_14</text>
+        </name>
+      </place>
+      <place id="ent_xgw_71">
+        <name>
+          <text>ent_xgw_71</text>
+        </name>
+      </place>
+      <place id="ent_xgw_117">
+        <name>
+          <text>ent_xgw_117</text>
+        </name>
+      </place>
+      <place id="ent_tas_123">
+        <name>
+          <text>ent_tas_123</text>
+        </name>
+      </place>
+      <place id="exi_xgw_56">
+        <name>
+          <text>exi_xgw_56</text>
+        </name>
+      </place>
+      <place id="exi_xgw_107">
+        <name>
+          <text>exi_xgw_107</text>
+        </name>
+      </place>
+      <place id="ent_ser_76">
+        <name>
+          <text>ent_ser_76</text>
+        </name>
+      </place>
+      <place id="exi_xgw_48">
+        <name>
+          <text>exi_xgw_48</text>
+        </name>
+      </place>
+      <place id="exi_xgw_40">
+        <name>
+          <text>exi_xgw_40</text>
+        </name>
+      </place>
+      <place id="ent_tas_103">
+        <name>
+          <text>ent_tas_103</text>
+        </name>
+      </place>
+      <transition id="tas_106">
+        <name>
+          <text>Auction storage auction = tokenIdToAuction[_tokenId]</text>
+        </name>
+      </transition>
+      <transition id="tas_60">
+        <name>
+          <text>[_currentPrice] secondsPassed = now - _auction.startedAt</text>
+        </name>
+      </transition>
+      <transition id="sfl_Flow_34">
+        <name>
+          <text>sfl_Flow_34</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="03638b79-b5df-47eb-9a83-e60a98f7a7ef"/>
+      </transition>
+      <transition id="sfl_Flow_4">
+        <name>
+          <text>sfl_Flow_4</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="567376b5-567b-469a-b63d-dd9d9f38d8ac"/>
+      </transition>
+      <transition id="sfl_Flow_38">
+        <name>
+          <text>sfl_Flow_38</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="144904bd-021f-44e1-bfb2-c7d140de8afd"/>
+      </transition>
+      <transition id="tas_111">
+        <name>
+          <text>Auction storage auction = tokenIdToAuction[_tokenId]</text>
+        </name>
+      </transition>
+      <transition id="tas_8">
+        <name>
+          <text>owner = newOwner</text>
+        </name>
+      </transition>
+      <transition id="tas_2">
+        <name>
+          <text>owner = msg.sender</text>
+        </name>
+      </transition>
+      <transition id="tas_121">
+        <name>
+          <text>[_computeCurrentPrice] int256 currentPriceChange = totalPriceChange * int256(_secondsPa…</text>
+        </name>
+      </transition>
+      <transition id="ser_76">
+        <name>
+          <text>[_transfer] nonFungibleContract.transfer(_receiver, _tokenId)</text>
+        </name>
+      </transition>
+      <transition id="sfl_Flow_110">
+        <name>
+          <text>sfl_Flow_110</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="c4047ef1-076c-4380-ac23-4e3d3a0e3469"/>
+      </transition>
+      <transition id="tas_24">
+        <name>
+          <text>paused = false</text>
+        </name>
+      </transition>
+      <transition id="tas_101">
+        <name>
+          <text>[_removeAuction] delete tokenIdToAuction[_tokenId]</text>
+        </name>
+      </transition>
+      <transition id="sfl_Flow_25">
+        <name>
+          <text>sfl_Flow_25</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="324465a1-ca4c-4213-b411-fca4a13c5cd2"/>
+      </transition>
+      <transition id="sen_35">
+        <name>
+          <text>Envoyer des ETH : bool res = nftAddress.send(this.balance)</text>
+        </name>
+      </transition>
+      <transition id="sfl_Flow_5">
+        <name>
+          <text>sfl_Flow_5</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="bd78ff3a-78c9-4f2e-a6ac-904a64f31911"/>
+      </transition>
+      <transition id="tas_86">
+        <name>
+          <text>address seller = auction.seller</text>
+        </name>
+      </transition>
+      <transition id="tas_98">
+        <name>
+          <text>Auction storage auction = tokenIdToAuction[_tokenId]</text>
+        </name>
+      </transition>
+      <transition id="tas_65">
+        <name>
+          <text>[_bid] address seller = auction.seller</text>
+        </name>
+      </transition>
+      <transition id="sfl_Flow_89">
+        <name>
+          <text>sfl_Flow_89</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="3a510f84-9abd-4f10-96d4-b92c337cb430"/>
+      </transition>
+      <transition id="tas_72">
+        <name>
+          <text>[_bid] uint256 bidExcess = _bidAmount - price</text>
+        </name>
+      </transition>
+      <transition id="tas_120">
+        <name>
+          <text>[_computeCurrentPrice] int256 totalPriceChange = int256(_endingPrice) - int256(_startin…</text>
+        </name>
+      </transition>
+      <transition id="tas_89">
+        <name>
+          <text>[_removeAuction] delete tokenIdToAuction[_tokenId]</text>
+        </name>
+      </transition>
+      <transition id="sen_73">
+        <name>
+          <text>[_bid] Envoyer des ETH : msg.sender.transfer(bidExcess)</text>
+        </name>
+      </transition>
+      <transition id="tas_25">
+        <name>
+          <text>Unpause()</text>
+        </name>
+      </transition>
+      <transition id="sfl_Flow_105">
+        <name>
+          <text>sfl_Flow_105</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="e936bb41-964f-4540-9fa0-12b925576663"/>
+      </transition>
+      <transition id="ser_102">
+        <name>
+          <text>[_transfer] nonFungibleContract.transfer(_receiver, _tokenId)</text>
+        </name>
+      </transition>
+      <transition id="xgw_80">
+        <name>
+          <text>xgw_80</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="1c868d39-e501-437f-971d-5e47bab989cc"/>
+      </transition>
+      <transition id="tas_114">
+        <name>
+          <text>[_currentPrice] uint256 secondsPassed = 0</text>
+        </name>
+      </transition>
+      <transition id="sfl_Flow_19">
+        <name>
+          <text>sfl_Flow_19</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="ebc00c75-3f13-432d-940a-dc03357f53b4"/>
+      </transition>
+      <transition id="tas_16">
+        <name>
+          <text>paused = true</text>
+        </name>
+      </transition>
+      <transition id="sfl_Flow_80">
+        <name>
+          <text>sfl_Flow_80</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="bd935f72-87e0-47ec-a292-b4dc070ae689"/>
+      </transition>
+      <transition id="tas_69">
+        <name>
+          <text>[_bid] uint256 sellerProceeds = price - auctioneerCut</text>
+        </name>
+      </transition>
+      <transition id="sfl_Flow_55">
+        <name>
+          <text>sfl_Flow_55</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="1f7c49df-2cee-4655-a697-24a2d618beb2"/>
+      </transition>
+      <transition id="59dd1fb3-8d07-4c5f-a7ac-29424ff89de0">
+        <name>
+          <text>59dd1fb3-8d07-4c5f-a7ac-29424ff89de0</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="1419ff23-0f70-4351-8e1d-d7faeae849f6"/>
+      </transition>
+      <transition id="sfl_Flow_58">
+        <name>
+          <text>sfl_Flow_58</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="5f485482-1fc2-45e4-98df-b97f9d19d180"/>
+      </transition>
+      <transition id="sfl_Flow_11">
+        <name>
+          <text>sfl_Flow_11</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="197e13a4-7b16-49a8-95e4-58580081f68b"/>
+      </transition>
+      <transition id="sfl_Flow_39">
+        <name>
+          <text>sfl_Flow_39</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="5c6441dd-06ef-4a05-b8d8-3d3bb3666572"/>
+      </transition>
+      <transition id="xgw_124">
+        <name>
+          <text>xgw_124</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="4154da89-076b-484b-af56-4dd3d8215881"/>
+      </transition>
+      <transition id="sfl_Flow_13">
+        <name>
+          <text>sfl_Flow_13</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="be180926-c3ca-4797-afab-5e6dc4043d0c"/>
+      </transition>
+      <transition id="tas_79">
+        <name>
+          <text>gen0SaleCount++</text>
+        </name>
+      </transition>
+      <transition id="tas_83">
+        <name>
+          <text>Auction storage auction = tokenIdToAuction[_tokenId]</text>
+        </name>
+      </transition>
+      <transition id="tas_103">
+        <name>
+          <text>[_cancelAuction] AuctionCancelled(_tokenId)</text>
+        </name>
+      </transition>
+      <transition id="tas_123">
+        <name>
+          <text>[_computeCurrentPrice] return uint256(currentPrice)</text>
+        </name>
+      </transition>
+      <transition id="tas_47">
+        <name>
+          <text>Auction memory auction = Auction( _seller, uint128(_startingPrice), uint128(_endingPric…</text>
+        </name>
+      </transition>
+      <transition id="6771bf20-b59d-4847-a99f-7e022b785acb">
+        <name>
+          <text>6771bf20-b59d-4847-a99f-7e022b785acb</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="6187383b-36e2-4ce9-a087-d6e32d0e3f8e"/>
+      </transition>
+      <transition id="tas_66">
+        <name>
+          <text>[_removeAuction] delete tokenIdToAuction[_tokenId]</text>
+        </name>
+      </transition>
+      <transition id="ser_90">
+        <name>
+          <text>[_transfer] nonFungibleContract.transfer(_receiver, _tokenId)</text>
+        </name>
+      </transition>
+      <transition id="sfl_Flow_50">
+        <name>
+          <text>sfl_Flow_50</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="86ee0692-131a-4790-9a71-1fed46bd07e9"/>
+      </transition>
+      <transition id="sen_70">
+        <name>
+          <text>[_bid] Envoyer des ETH : seller.transfer(sellerProceeds)</text>
+        </name>
+      </transition>
+      <transition id="tas_62">
+        <name>
+          <text>[_currentPrice] return _computeCurrentPrice( _auction.startingPrice, _auction.endingPri…</text>
+        </name>
+      </transition>
+      <transition id="sfl_Flow_76">
+        <name>
+          <text>sfl_Flow_76</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="a9ab176c-af8c-47e2-bb33-0354b9611dc4"/>
+      </transition>
+      <transition id="sfl_Flow_66">
+        <name>
+          <text>sfl_Flow_66</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="5ea63745-798b-4c16-a36f-b4a1f275089b"/>
+      </transition>
+      <transition id="sfl_Flow_102">
+        <name>
+          <text>sfl_Flow_102</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="187e8917-5d9b-4385-b98d-6a97190982f8"/>
+      </transition>
+      <transition id="tas_74">
+        <name>
+          <text>[_bid] AuctionSuccessful(_tokenId, price, msg.sender)</text>
+        </name>
+      </transition>
+      <transition id="tas_51">
+        <name>
+          <text>[_addAuction] AuctionCreated( uint256(_tokenId), uint256(_auction.startingPrice), uint2…</text>
+        </name>
+      </transition>
+      <transition id="sfl_Flow_8">
+        <name>
+          <text>sfl_Flow_8</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="f89d9498-d8c2-4f95-94df-5ea4143bdf2f"/>
+      </transition>
+      <transition id="6368cde9-6a9a-45ae-9e35-0cafe34b7f5c">
+        <name>
+          <text>6368cde9-6a9a-45ae-9e35-0cafe34b7f5c</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="1cb5782b-61ff-4df4-a898-9daf9999c984"/>
+      </transition>
+      <transition id="tas_122">
+        <name>
+          <text>[_computeCurrentPrice] int256 currentPrice = int256(_startingPrice) + currentPriceChange</text>
+        </name>
+      </transition>
+      <transition id="tas_54">
+        <name>
+          <text>address seller = tokenIdToAuction[_tokenId].seller</text>
+        </name>
+      </transition>
+      <transition id="sfl_Flow_18">
+        <name>
+          <text>sfl_Flow_18</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="145bb341-8566-4656-a2f5-ef70984a9b67"/>
+      </transition>
+      <transition id="a2742c35-98a6-48d6-aab1-20d44e0adccb">
+        <name>
+          <text>a2742c35-98a6-48d6-aab1-20d44e0adccb</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="d03018bb-987d-429b-8ef3-56ab0ec1141e"/>
+      </transition>
+      <transition id="ser_46">
+        <name>
+          <text>[_escrow] nonFungibleContract.transferFrom(_owner, this, _tokenId)</text>
+        </name>
+      </transition>
+      <transition id="tas_32">
+        <name>
+          <text>address nftAddress = address(nonFungibleContract)</text>
+        </name>
+      </transition>
+      <transition id="sfl_Flow_43">
+        <name>
+          <text>sfl_Flow_43</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="da45d886-7b83-434e-98ee-c271cb060f51"/>
+      </transition>
+      <transition id="sfl_Flow_94">
+        <name>
+          <text>sfl_Flow_94</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="015795dc-c2c4-4d96-9d60-7395e2c072e4"/>
+      </transition>
+      <transition id="sfl_Flow_90">
+        <name>
+          <text>sfl_Flow_90</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="90759901-98bc-4398-bb23-eba53e95dbcf"/>
+      </transition>
+      <transition id="tas_50">
+        <name>
+          <text>[_addAuction] tokenIdToAuction[_tokenId] = _auction</text>
+        </name>
+      </transition>
+      <transition id="b28dd48c-08a1-4604-8790-dcc2e8e99c9c">
+        <name>
+          <text>b28dd48c-08a1-4604-8790-dcc2e8e99c9c</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="f6efbf50-e3a6-4c3a-9a73-a973b56c0d17"/>
+      </transition>
+      <transition id="sfl_Flow_12">
+        <name>
+          <text>sfl_Flow_12</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="e213b591-d6b3-4138-8452-97f8a7d84280"/>
+      </transition>
+      <transition id="sfl_Flow_33">
+        <name>
+          <text>sfl_Flow_33</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="7034125d-ad7c-45a9-940d-7f5bc45caa55"/>
+      </transition>
+      <transition id="tas_116">
+        <name>
+          <text>[_currentPrice] secondsPassed = now - _auction.startedAt</text>
+        </name>
+      </transition>
+      <transition id="tas_68">
+        <name>
+          <text>[_computeCut] return _price * ownerCut / 10000</text>
+        </name>
+      </transition>
+      <transition id="sfl_Flow_91">
+        <name>
+          <text>sfl_Flow_91</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="b72432ec-e173-4d84-9020-60c42e0c6270"/>
+      </transition>
+      <transition id="xgw_9">
+        <name>
+          <text>xgw_9</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="db16edd6-9bc1-485b-a0cd-6af4fb81115a"/>
+      </transition>
+      <transition id="bf7c5f62-6113-45c7-9101-0bd17a24f021">
+        <name>
+          <text>bf7c5f62-6113-45c7-9101-0bd17a24f021</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="e56759c7-75dd-44d7-9c08-15c2cf9520e9"/>
+      </transition>
+      <transition id="sfl_Flow_26">
+        <name>
+          <text>sfl_Flow_26</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="37f3aa73-b98d-4f43-a17e-7f97be92071a"/>
+      </transition>
+      <transition id="sfl_Flow_20">
+        <name>
+          <text>sfl_Flow_20</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="893ea209-3037-422e-880f-fb81fb20d85c"/>
+      </transition>
+      <transition id="tas_128">
+        <name>
+          <text>for (uint256 i = 0; i &lt; 5; i++) → sum += lastGen0SalePrices[i]</text>
+        </name>
+      </transition>
+      <transition id="tas_75">
+        <name>
+          <text>[_bid] return price</text>
+        </name>
+      </transition>
+      <transition id="tas_119">
+        <name>
+          <text>[_computeCurrentPrice] return _endingPrice</text>
+        </name>
+      </transition>
+      <transition id="tas_91">
+        <name>
+          <text>[_cancelAuction] AuctionCancelled(_tokenId)</text>
+        </name>
+      </transition>
+      <transition id="sfl_Flow_83">
+        <name>
+          <text>sfl_Flow_83</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="591b1392-912d-4a4d-9bb5-e6485bd6eb0a"/>
+      </transition>
+      <transition id="tas_127">
+        <name>
+          <text>uint256 sum = 0</text>
+        </name>
+      </transition>
+      <transition id="tas_78">
+        <name>
+          <text>lastGen0SalePrices[gen0SaleCount % 5] = price</text>
+        </name>
+      </transition>
+      <transition id="sfl_Flow_36">
+        <name>
+          <text>sfl_Flow_36</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="69a1fa5a-9090-418f-8552-fe3830d4e656"/>
+      </transition>
+      <transition id="tas_55">
+        <name>
+          <text>[_bid] Auction storage auction = tokenIdToAuction[_tokenId]</text>
+        </name>
+      </transition>
+      <transition id="xgw_117">
+        <name>
+          <text>xgw_117</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="1dfc9d3c-7fc2-479d-a764-2d2c4632df9c"/>
+      </transition>
+      <transition id="tas_17">
+        <name>
+          <text>Pause()</text>
+        </name>
+      </transition>
+      <transition id="sfl_Flow_29">
+        <name>
+          <text>sfl_Flow_29</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="c454e563-b02a-4bbf-9394-cb8de84b84b4"/>
+      </transition>
+      <transition id="sfl_Flow_37">
+        <name>
+          <text>sfl_Flow_37</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="fdf84816-0967-466f-a497-29ee547d3e89"/>
+      </transition>
+      <transition id="tas_58">
+        <name>
+          <text>[_currentPrice] uint256 secondsPassed = 0</text>
+        </name>
+      </transition>
+      <transition id="sfl_Flow_35">
+        <name>
+          <text>sfl_Flow_35</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="f5396968-3ba2-4ea1-a136-23bf85b69c56"/>
+      </transition>
+      <transition id="sfl_Flow_101">
+        <name>
+          <text>sfl_Flow_101</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="cc5831d7-00a8-4791-a847-40e1284c1320"/>
+      </transition>
+      <arc id="2426820965904" source="tas_69" target="ent_sen_70"/>
+      <arc id="2426820567056" source="ent_tas_17" target="tas_17"/>
+      <arc id="2426820934160" source="exi_xgw_107" target="sfl_Flow_102"/>
+      <arc id="2426821013136" source="exi_xgw_67" target="tas_68"/>
+      <arc id="2426820991056" source="tas_58" target="exi_xgw_59"/>
+      <arc id="2426820023184" source="ent_tas_103" target="tas_103"/>
+      <arc id="2426821006224" source="tas_86" target="exi_xgw_87"/>
+      <arc id="2426820723728" source="exi_xgw_44" target="sfl_Flow_39"/>
+      <arc id="2426820899984" source="exi_xgw_7" target="sfl_Flow_8"/>
+      <arc id="2426821000528" source="tas_60" target="ent_xgw_61"/>
+      <arc id="2426820786832" source="exi_xgw_94" target="sfl_Flow_89"/>
+      <arc id="2426820998096" source="sfl_Flow_91" target="sink"/>
+      <arc id="2426821012752" source="exi_xgw_33" target="sen_35"/>
+      <arc id="2426819883216" source="source" target="59dd1fb3-8d07-4c5f-a7ac-29424ff89de0"/>
+      <arc id="2426821001360" source="tas_119" target="ent_xgw_124"/>
+      <arc id="2426820738000" source="exi_xgw_63" target="sfl_Flow_58"/>
+      <arc id="2426821003536" source="59dd1fb3-8d07-4c5f-a7ac-29424ff89de0" target="exi_xgw_28"/>
+      <arc id="2426820993232" source="ser_90" target="ent_tas_91"/>
+      <arc id="2426820741264" source="exi_xgw_42" target="sfl_Flow_37"/>
+      <arc id="2426821003408" source="sen_35" target="sink"/>
+      <arc id="2426820866640" source="exi_xgw_99" target="sfl_Flow_94"/>
+      <arc id="2426820606288" source="ent_xgw_117" target="xgw_117"/>
+      <arc id="2426820997456" source="tas_89" target="ent_ser_90"/>
+      <arc id="2426820995408" source="tas_25" target="sink"/>
+      <arc id="2426820991312" source="tas_91" target="sink"/>
+      <arc id="2426820919568" source="exi_xgw_12" target="sfl_Flow_12"/>
+      <arc id="2426820829200" source="exi_xgw_94" target="sfl_Flow_90"/>
+      <arc id="2426820747792" source="exi_xgw_28" target="sfl_Flow_25"/>
+      <arc id="2426820999760" source="sfl_Flow_39" target="sink"/>
+      <arc id="2426820646032" source="source" target="6771bf20-b59d-4847-a99f-7e022b785acb"/>
+      <arc id="2426821003024" source="tas_103" target="sink"/>
+      <arc id="2426820483472" source="ent_ser_76" target="ser_76"/>
+      <arc id="2426821011856" source="exi_xgw_56" target="tas_58"/>
+      <arc id="2426821009808" source="sfl_Flow_38" target="exi_xgw_44"/>
+      <arc id="2426821007760" source="ser_46" target="ent_tas_47"/>
+      <arc id="2426821005712" source="sfl_Flow_36" target="exi_xgw_42"/>
+      <arc id="2426821003664" source="xgw_124" target="sink"/>
+      <arc id="2426821007504" source="tas_128" target="sink"/>
+      <arc id="2426821011984" source="exi_xgw_99" target="tas_101"/>
+      <arc id="2426820834512" source="exi_xgw_96" target="sfl_Flow_91"/>
+      <arc id="2426819944912" source="ent_tas_121" target="tas_121"/>
+      <arc id="2426821009552" source="ser_102" target="ent_tas_103"/>
+      <arc id="2426820958672" source="ent_xgw_71" target="tas_72"/>
+      <arc id="2426820836560" source="exi_xgw_28" target="sfl_Flow_26"/>
+      <arc id="2426820861392" source="exi_xgw_22" target="sfl_Flow_20"/>
+      <arc id="2426820992464" source="tas_32" target="exi_xgw_33"/>
+      <arc id="2426820961936" source="sfl_Flow_66" target="ent_xgw_71"/>
+      <arc id="2426821007120" source="tas_66" target="exi_xgw_67"/>
+      <arc id="2426821014032" source="source" target="tas_106"/>
+      <arc id="2426821009936" source="tas_79" target="ent_xgw_80"/>
+      <arc id="2426820964880" source="tas_111" target="exi_xgw_112"/>
+      <arc id="2426821003792" source="tas_51" target="sink"/>
+      <arc id="2426821011600" source="exi_xgw_87" target="tas_89"/>
+      <arc id="2426821007888" source="b28dd48c-08a1-4604-8790-dcc2e8e99c9c" target="exi_xgw_20"/>
+      <arc id="2426821005840" source="sfl_Flow_20" target="sink"/>
+      <arc id="2426820703056" source="exi_xgw_84" target="sfl_Flow_80"/>
+      <arc id="2426820991568" source="sfl_Flow_4" target="sink"/>
+      <arc id="2426819906128" source="ent_tas_91" target="tas_91"/>
+      <arc id="2426820985424" source="tas_120" target="ent_tas_121"/>
+      <arc id="2426820731472" source="exi_xgw_5" target="sfl_Flow_5"/>
+      <arc id="2426821013648" source="source" target="tas_2"/>
+      <arc id="2426820996560" source="tas_74" target="ent_tas_75"/>
+      <arc id="2426821001040" source="tas_50" target="ent_tas_51"/>
+      <arc id="2426820487824" source="ent_sen_73" target="sen_73"/>
+      <arc id="2426821005968" source="sfl_Flow_94" target="sink"/>
+      <arc id="2426819922576" source="ent_tas_79" target="tas_79"/>
+      <arc id="2426821012112" source="source" target="tas_111"/>
+      <arc id="2426821008016" source="sfl_Flow_33" target="sink"/>
+      <arc id="2426820516496" source="ent_tas_66" target="tas_66"/>
+      <arc id="2426821013520" source="exi_xgw_14" target="tas_16"/>
+      <arc id="2426820998608" source="tas_83" target="exi_xgw_84"/>
+      <arc id="2426820993744" source="tas_98" target="exi_xgw_99"/>
+      <arc id="2426820520656" source="ent_tas_25" target="tas_25"/>
+      <arc id="2426820921680" source="exi_xgw_40" target="sfl_Flow_36"/>
+      <arc id="2426821006352" source="sfl_Flow_29" target="sink"/>
+      <arc id="2426820996176" source="sen_70" target="ent_xgw_71"/>
+      <arc id="2426820967184" source="tas_127" target="ent_tas_128"/>
+      <arc id="2426820490000" source="ent_xgw_80" target="xgw_80"/>
+      <arc id="2426821014288" source="exi_xgw_84" target="tas_86"/>
+      <arc id="2426821010192" source="sfl_Flow_13" target="sink"/>
+      <arc id="2426821008144" source="sfl_Flow_12" target="exi_xgw_14"/>
+      <arc id="2426821006096" source="sfl_Flow_19" target="exi_xgw_22"/>
+      <arc id="2426821012240" source="exi_xgw_115" target="tas_116"/>
+      <arc id="2426820963216" source="sfl_Flow_34" target="exi_xgw_40"/>
+      <arc id="2426821012880" source="exi_xgw_7" target="tas_8"/>
+      <arc id="2426820926992" source="exi_xgw_33" target="sfl_Flow_29"/>
+      <arc id="2426820863504" source="exi_xgw_48" target="sfl_Flow_43"/>
+      <arc id="2426820563856" source="ent_tas_69" target="tas_69"/>
+      <arc id="2426821008272" source="tas_114" target="exi_xgw_115"/>
+      <arc id="2426821014416" source="exi_xgw_22" target="tas_24"/>
+      <arc id="2426821012368" source="exi_xgw_118" target="tas_119"/>
+      <arc id="2426820997840" source="sfl_Flow_8" target="ent_xgw_9"/>
+      <arc id="2426820705168" source="exi_xgw_59" target="sfl_Flow_55"/>
+      <arc id="2426820826064" source="exi_xgw_12" target="sfl_Flow_11"/>
+      <arc id="2426820740176" source="exi_xgw_40" target="sfl_Flow_35"/>
+      <arc id="2426820931088" source="exi_xgw_107" target="sfl_Flow_101"/>
+      <arc id="2426820996048" source="sfl_Flow_90" target="exi_xgw_96"/>
+      <arc id="2426820990928" source="tas_72" target="ent_sen_73"/>
+      <arc id="2426821005584" source="tas_2" target="sink"/>
+      <arc id="2426820893648" source="exi_xgw_42" target="sfl_Flow_38"/>
+      <arc id="2426821014544" source="source" target="tas_54"/>
+      <arc id="2426820746704" source="exi_xgw_20" target="sfl_Flow_18"/>
+      <arc id="2426821003152" source="sfl_Flow_80" target="sink"/>
+      <arc id="2426821008400" source="xgw_80" target="sink"/>
+      <arc id="2426821012496" source="ent_xgw_61" target="tas_62"/>
+      <arc id="2426821004304" source="tas_62" target="exi_xgw_63"/>
+      <arc id="2426820275280" source="ent_tas_55" target="tas_55"/>
+      <arc id="2426821000272" source="tas_75" target="ent_ser_76"/>
+      <arc id="2426820510800" source="ent_ser_90" target="ser_90"/>
+      <arc id="2426820985936" source="sfl_Flow_76" target="ent_xgw_80"/>
+      <arc id="2426821009680" source="tas_121" target="ent_tas_122"/>
+      <arc id="2426820999504" source="sen_73" target="ent_tas_74"/>
+      <arc id="2426820964368" source="tas_106" target="exi_xgw_107"/>
+      <arc id="2426821014160" source="exi_xgw_96" target="tas_98"/>
+      <arc id="2426821008528" source="sfl_Flow_11" target="sink"/>
+      <arc id="2426821006480" source="tas_17" target="sink"/>
+      <arc id="2426821004432" source="tas_68" target="ent_tas_69"/>
+      <arc id="2426821014672" source="exi_xgw_44" target="ser_46"/>
+      <arc id="2426821002384" source="sfl_Flow_37" target="sink"/>
+      <arc id="2426821011728" source="exi_xgw_118" target="tas_120"/>
+      <arc id="2426820787856" source="exi_xgw_38" target="sfl_Flow_33"/>
+      <arc id="2426821009296" source="xgw_117" target="exi_xgw_118"/>
+      <arc id="2426820990160" source="sfl_Flow_25" target="sink"/>
+      <arc id="2426821013776" source="exi_xgw_48" target="tas_50"/>
+      <arc id="2426821011344" source="source" target="tas_83"/>
+      <arc id="2426821004560" source="6771bf20-b59d-4847-a99f-7e022b785acb" target="exi_xgw_38"/>
+      <arc id="2426820855056" source="exi_xgw_67" target="sfl_Flow_66"/>
+      <arc id="2426821010960" source="tas_122" target="ent_tas_123"/>
+      <arc id="2426821000784" source="sfl_Flow_58" target="sink"/>
+      <arc id="2426820273552" source="source" target="a2742c35-98a6-48d6-aab1-20d44e0adccb"/>
+      <arc id="2426820560272" source="ent_tas_51" target="tas_51"/>
+      <arc id="2426821010832" source="ser_76" target="exi_xgw_77"/>
+      <arc id="2426820648336" source="source" target="6368cde9-6a9a-45ae-9e35-0cafe34b7f5c"/>
+      <arc id="2426820652432" source="ent_tas_74" target="tas_74"/>
+      <arc id="2426821006736" source="sfl_Flow_89" target="sink"/>
+      <arc id="2426821002640" source="6368cde9-6a9a-45ae-9e35-0cafe34b7f5c" target="exi_xgw_12"/>
+      <arc id="2426820833488" source="exi_xgw_38" target="sfl_Flow_34"/>
+      <arc id="2426821013008" source="source" target="tas_32"/>
+      <arc id="2426820605392" source="ent_tas_122" target="tas_122"/>
+      <arc id="2426820835536" source="exi_xgw_5" target="sfl_Flow_4"/>
+      <arc id="2426820991440" source="sfl_Flow_102" target="sink"/>
+      <arc id="2426820481808" source="ent_ser_102" target="ser_102"/>
+      <arc id="2426821010576" source="sfl_Flow_18" target="sink"/>
+      <arc id="2426820607184" source="ent_tas_47" target="tas_47"/>
+      <arc id="2426819929616" source="ent_xgw_124" target="xgw_124"/>
+      <arc id="2426820967952" source="tas_54" target="ent_tas_55"/>
+      <arc id="2426821008912" source="sfl_Flow_101" target="sink"/>
+      <arc id="2426821004816" source="sfl_Flow_50" target="sink"/>
+      <arc id="2426821012624" source="exi_xgw_59" target="tas_60"/>
+      <arc id="2426820992592" source="tas_101" target="ent_ser_102"/>
+      <arc id="2426820025936" source="ent_sen_70" target="sen_70"/>
+      <arc id="2426820990544" source="sfl_Flow_105" target="sink"/>
+      <arc id="2426820968080" source="tas_8" target="ent_xgw_9"/>
+      <arc id="2426820993104" source="sfl_Flow_55" target="ent_xgw_61"/>
+      <arc id="2426821006992" source="tas_116" target="ent_xgw_117"/>
+      <arc id="2426820990672" source="bf7c5f62-6113-45c7-9101-0bd17a24f021" target="exi_xgw_94"/>
+      <arc id="2426820992720" source="sfl_Flow_83" target="sink"/>
+      <arc id="2426820986576" source="tas_24" target="ent_tas_25"/>
+      <arc id="2426819911376" source="source" target="b28dd48c-08a1-4604-8790-dcc2e8e99c9c"/>
+      <arc id="2426820999632" source="sfl_Flow_5" target="exi_xgw_7"/>
+      <arc id="2426820599504" source="source" target="bf7c5f62-6113-45c7-9101-0bd17a24f021"/>
+      <arc id="2426820564752" source="ent_xgw_9" target="xgw_9"/>
+      <arc id="2426820968208" source="sfl_Flow_110" target="ent_xgw_117"/>
+      <arc id="2426821013264" source="exi_xgw_77" target="tas_78"/>
+      <arc id="2426821009168" source="tas_16" target="ent_tas_17"/>
+      <arc id="2426820754192" source="exi_xgw_20" target="sfl_Flow_19"/>
+      <arc id="2426821004944" source="sfl_Flow_26" target="sink"/>
+      <arc id="2426820732624" source="exi_xgw_14" target="sfl_Flow_13"/>
+      <arc id="2426820964240" source="tas_123" target="ent_xgw_124"/>
+      <arc id="2426820996944" source="sfl_Flow_35" target="sink"/>
+      <arc id="2426820478800" source="ent_tas_128" target="tas_128"/>
+      <arc id="2426820994896" source="a2742c35-98a6-48d6-aab1-20d44e0adccb" target="exi_xgw_5"/>
+      <arc id="2426821009424" source="tas_55" target="exi_xgw_56"/>
+      <arc id="2426821013904" source="exi_xgw_112" target="tas_114"/>
+      <arc id="2426820700880" source="exi_xgw_112" target="sfl_Flow_105"/>
+      <arc id="2426820987856" source="tas_65" target="ent_tas_66"/>
+      <arc id="2426820511632" source="ent_tas_75" target="tas_75"/>
+      <arc id="2426819927952" source="ent_tas_123" target="tas_123"/>
+      <arc id="2426821005200" source="xgw_9" target="sink"/>
+      <arc id="2426821013392" source="exi_xgw_63" target="tas_65"/>
+      <arc id="2426821011472" source="source" target="tas_127"/>
+      <arc id="2426821007248" source="sfl_Flow_43" target="sink"/>
+      <arc id="2426820959376" source="tas_78" target="ent_tas_79"/>
+      <arc id="2426820827088" source="exi_xgw_56" target="sfl_Flow_50"/>
+      <arc id="2426820736976" source="exi_xgw_87" target="sfl_Flow_83"/>
+      <arc id="2426821001168" source="tas_47" target="exi_xgw_48"/>
+      <arc id="2426820745680" source="exi_xgw_115" target="sfl_Flow_110"/>
+      <arc id="2426820932112" source="exi_xgw_77" target="sfl_Flow_76"/>
+    </page>
+    <finalmarkings>
+      <marking>
+        <place idref="sink">
+          <text>1</text>
+        </place>
+      </marking>
+    </finalmarkings>
+  </net>
+</pnml>

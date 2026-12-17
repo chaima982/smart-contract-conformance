@@ -1,0 +1,21 @@
+mode,contract,lines,exit,error,inheritance,modifier,loop,assembly,delegatecall,fallback/receive,library,try/catch,unchecked,emit,revert,external call,tasks,gateways,end_events,loop_markers,pm4py_ok,visible_transitions
+simple,Address.sol,244,1,Aucune fonction a modeliser (essayez --include-views).,False,False,False,True,True,False,True,False,False,False,True,True,,,,,,
+simple,ERC20.sol,365,0,,True,False,False,False,False,False,False,False,True,True,True,False,5.0,2.0,1.0,0.0,True,5.0
+simple,Escrow.sol,67,0,,True,False,False,False,False,False,False,False,False,True,False,False,2.0,2.0,1.0,0.0,True,2.0
+simple,Escrow_flattened.sol,272,0,,True,True,False,False,False,False,False,False,False,True,False,False,4.0,2.0,1.0,0.0,True,4.0
+simple,Ownable.sol,83,0,,True,True,False,False,False,False,False,False,False,True,False,False,2.0,2.0,1.0,0.0,True,2.0
+simple,Pausable.sol,105,1,Aucune fonction a modeliser (essayez --include-views).,True,True,False,False,False,False,False,False,False,True,False,False,,,,,,
+simple,PaymentSplitter.sol,214,0,,True,False,True,False,False,True,False,False,True,True,False,False,2.0,2.0,1.0,0.0,True,2.0
+simple,Proxy.sol,86,1,Aucune fonction a modeliser (essayez --include-views).,False,False,False,True,True,True,False,False,False,False,True,False,,,,,,
+simple,TimelockController.sol,422,0,,True,True,True,False,False,True,False,False,False,True,False,True,9.0,2.0,1.0,0.0,True,9.0
+simple,VestingWallet.sol,145,0,,True,False,False,False,False,True,False,False,False,True,False,False,2.0,2.0,1.0,0.0,True,2.0
+detail,Address.sol,244,1,Aucune fonction a modeliser (essayez --include-views).,False,False,False,True,True,False,True,False,False,False,True,True,,,,,,
+detail,ERC20.sol,365,0,,True,False,False,False,False,False,False,False,True,True,True,False,26.0,16.0,19.0,0.0,True,26.0
+detail,Escrow.sol,67,0,,True,False,False,False,False,False,False,False,False,True,False,False,7.0,2.0,4.0,0.0,True,7.0
+detail,Escrow_flattened.sol,272,0,,True,True,False,False,False,False,False,False,False,True,False,False,13.0,5.0,9.0,0.0,True,13.0
+detail,Ownable.sol,83,0,,True,True,False,False,False,False,False,False,False,True,False,False,6.0,3.0,5.0,0.0,True,6.0
+detail,Pausable.sol,105,1,Aucune fonction a modeliser (essayez --include-views).,True,True,False,False,False,False,False,False,False,True,False,False,,,,,,
+detail,PaymentSplitter.sol,214,0,,True,False,True,False,False,True,False,False,True,True,False,False,12.0,4.0,6.0,0.0,True,12.0
+detail,Proxy.sol,86,1,Aucune fonction a modeliser (essayez --include-views).,False,False,False,True,True,True,False,False,False,False,True,False,,,,,,
+detail,TimelockController.sol,422,0,,True,True,True,False,False,True,False,False,False,True,False,True,19.0,26.0,31.0,2.0,True,19.0
+detail,VestingWallet.sol,145,0,,True,False,False,False,False,True,False,False,False,True,False,False,8.0,0.0,2.0,0.0,True,8.0
