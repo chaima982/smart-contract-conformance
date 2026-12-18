@@ -42,7 +42,7 @@ approach2_loan/               Approach 2, loan process
   data/                         original log, seed-2026 log, marking after each transaction
   run_loan_seed2026.js          step 2: runs 100 loan cases on Ganache (Node.js)
   analyse_loan.py               step 3: fitness, precision, variants, marking evidence
-  loan_eval.py                  steps 3-4: alignments, token replay and rules L1-L5, faults F1-F6
+  loan_eval.py                  steps 3-4: alignments, token replay and rules L1-L6, faults F1-F6
   results/
 approach3_augur/              Approach 3, Augur rules
   contract_sources/             verified sources of the deployed contracts and notes on what the code enforces
