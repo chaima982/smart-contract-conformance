@@ -5,18 +5,6 @@
  "multi_event_traces": 565,
  "events": 4561,
  "left_truncated_traces": 1682,
- "variants_multi": {
-  "AuctionCreated>AuctionSuccessful": 254,
-  "AuctionCancelled>AuctionCreated": 131,
-  "AuctionCreated>AuctionCancelled": 51,
-  "AuctionSuccessful>AuctionCreated": 44,
-  "AuctionCancelled>AuctionCreated>AuctionSuccessful": 19,
-  "AuctionCreated>AuctionCancelled>AuctionCreated": 17,
-  "AuctionCreated>AuctionSuccessful>AuctionCreated": 15,
-  "AuctionCreated>AuctionCancelled>AuctionCreated>AuctionSuccessful": 6,
-  "AuctionCancelled>AuctionCreated>AuctionCancelled>AuctionCreated": 6,
-  "AuctionSuccessful>AuctionCreated>AuctionSuccessful": 5
- },
  "results": {
   "permissive/all": {
    "traces": 3874,
@@ -73,11 +61,10 @@
   },
   "state_rule/multi_shuffled": {
    "seeds": "42-51",
-   "mean_avg_trace_fitness": 0.7528,
-   "std": 0.0092
+   "mean_avg_trace_fitness": 0.7502,
+   "std": 0.0083
   },
   "empty_trace_on_permissive": {
-   "fitness": 0,
    "cost": 1,
    "visible_steps": 0
   }
