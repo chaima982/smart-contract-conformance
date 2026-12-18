@@ -41,11 +41,11 @@
   ]
  ],
  "labelled_reachable": {
-  "Appraise Property": false,
-  "Assess Elegibility": false,
-  "Assess Loan Risk": false,
-  "Confirm Acceptance": false,
-  "Enter Loan Application": false
+  "Appraise Property": true,
+  "Assess Elegibility": true,
+  "Assess Loan Risk": true,
+  "Confirm Acceptance": true,
+  "Enter Loan Application": true
  },
  "final_marking_reachable": null,
  "reachability_states": 9,

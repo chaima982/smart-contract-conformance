@@ -12,7 +12,7 @@ out["transitions"]=sorted([(t.name[:40],t.label) for t in net.transitions],key=l
 rg=reachability_graph.construct_reachability_graph(net,im)
 fired={e.name for e in rg.transitions}  # edge names = transition names
 labels={t.name:t.label for t in net.transitions}
-out["labelled_reachable"]={l:any(labels.get(n)==l for n in fired) for l in sorted({t.label for t in net.transitions if t.label})}
+out["labelled_reachable"]={l:any(repr(t) in fired for t in net.transitions if t.label==l) for l in sorted({t.label for t in net.transitions if t.label})}
 out["final_marking_reachable"]=any(dict(s.name and {} ) is not None and str(fm) in str(s.name) for s in rg.states) if False else None
 out["reachability_states"]=len(rg.states)
 # mapped model: give the BPMN event nodes their names as labels
