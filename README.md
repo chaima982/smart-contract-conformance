@@ -11,7 +11,7 @@ Each approach comes with a control experiment that shows whether the check can f
 
 | Folder | Content |
 |---|---|
-| `task1/` | Approach 1: auction extraction over blocks 8,000,000–8,019,999 (4,561 events, 3,874 traces), alignments, shuffle test (seeds 42–51), state-rule models |
+| `task1/` | Approach 1: auction extraction over blocks 8,000,000–8,019,999 (4,561 events, 3,874 traces). `task1_thesis_figures.py` reproduces the thesis numbers (alignments on the code model and on the state rule, shuffle test with seeds 42–51, faults F1–F4) and writes `task1_results.json` and `task2_approach1_faults.csv`; `task1_analysis.py` explores other strict models that the thesis does not report |
 | `task2/` | Approach 2: fault-injection results on the loan log |
 | `task3_4/` | Approach 2: loan run with seed 2026 covering all paths, marking after each transaction, model with mapped event labels |
 | `task5/` | Approach 2: alignments vs token replay vs rules (empty folder; the code is `loan_eval.py` at the root) |
@@ -61,7 +61,8 @@ Paths are relative to the project root. Use a virtual environment with the analy
 | Step | Command | Env. | Network |
 |---|---|---|---|
 | Auction extraction | `python experiments/task1/task1_extract_long.py` | E | yes |
-| Auction alignments, shuffle test | `python experiments/task1/task1_analysis.py` | A | no |
+| Auction alignments, shuffle test, faults F1–F4 (thesis figures) | `python experiments/task1/task1_thesis_figures.py` | A | no |
+| Other strict auction models (not in the thesis) | `python experiments/task1/task1_analysis.py` | A | no |
 | Loan run, all paths (seed 2026) | `node experiments/task3_4/run_loan_v2.js` (needs Ganache 7.9.2; the script expects it under `$HOME/gw/node_modules`, so adapt the path) | Node | no |
 | Loan analysis | `python experiments/task3_4/analyse_loan.py` | A | no |
 | Loan: three techniques, fault injection | `python experiments/loan_eval.py` | A | no |
@@ -74,6 +75,9 @@ Paths are relative to the project root. Use a virtual environment with the analy
 | PM4Py version difference | `python experiments/pm4py_bug/repro_pm4py_bpmn.py approche2/demo_running_example.bpmn approche2/event_log.csv` | A, then pm4py 2.7.23.11 | no |
 
 Random choices use fixed seeds: 42–51 for the shuffle test, 2026 for the loan runs and the fault injection. Main-network extractions depend on the API provider; the block ranges are given above.
+
+## Citation
+Archived on Zenodo. Cite the concept DOI, which always resolves to the latest version: [10.5281/zenodo.25354478](https://doi.org/10.5281/zenodo.25354478).
 
 ## Licence
 MIT, see `LICENSE`.
