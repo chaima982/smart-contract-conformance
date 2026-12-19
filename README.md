@@ -53,7 +53,7 @@ approach3_augur/              Approach 3, Augur rules
   perturbation_r1_r6.py         step 4: one injected violation per rule
   original_scripts/             first version of the extraction script, kept for reference
   results/
-sol2bpmn/                     the Sol2bpmn converter and its validation on 10 OpenZeppelin contracts
+sol2bpmn/                     the Sol2bpmn converter and its validation on 9 OpenZeppelin contracts (+ a flattened Escrow)
 pm4py_version_bug/            minimal reproduction of the PM4Py 2.7.23.11 / 2.7.23.15 conversion difference
 common/net_common.py          shared Etherscan and decoding helpers for the extraction scripts
 ```
@@ -69,7 +69,7 @@ Run the commands from the root of this repository, in a Python environment with 
 | Approach 2: alignments vs token replay vs rules, faults F1–F6 | `python approach2_loan/loan_eval.py` | `approach2_loan/results/loan_fault_*` |
 | Approach 3: rules R1–R6 on 1,324 orders | `python approach3_augur/declare_check.py` | `approach3_augur/results/declare_*` |
 | Approach 3: rule perturbation P0–P6 | `python approach3_augur/perturbation_r1_r6.py` | `approach3_augur/results/perturbation_*` |
-| Sol2bpmn on 10 contracts | `python sol2bpmn/validation/run_sol2bpmn.py` | `sol2bpmn/validation/` |
+| Sol2bpmn on 9 OpenZeppelin contracts and a flattened Escrow | `python sol2bpmn/validation/run_sol2bpmn.py` | `sol2bpmn/validation/` |
 
 Random choices use fixed seeds: 42–51 for the shuffle test, 2026 for the loan runs.
 

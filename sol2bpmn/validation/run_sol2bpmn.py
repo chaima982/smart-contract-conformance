@@ -1,5 +1,5 @@
-"""Validation of Sol2bpmn: run ../Sol2bpmn.py in simple and detailed mode on the 10 OpenZeppelin 4.9.6 contracts of
-contracts/, convert each BPMN with PM4Py, and list the Solidity constructs of each contract.
+"""Validation of Sol2bpmn: run ../Sol2bpmn.py in simple and detailed mode on 9 OpenZeppelin 4.9.6 contracts and a
+flattened copy of Escrow (contracts/), convert each BPMN with PM4Py, and list the Solidity constructs of each contract.
 Writes out/*.bpmn and sol2bpmn_validation.csv.  Run:  python sol2bpmn/validation/run_sol2bpmn.py"""
 import subprocess, re, os, json, sys, warnings; warnings.filterwarnings("ignore")
 import pandas as pd, pm4py
