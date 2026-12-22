@@ -96,7 +96,7 @@ All alignment results use PM4Py 2.7.23.15. Version 2.7.23.11 converts the loan m
 
 ## Citation
 
-Archived on Zenodo. Cite the concept DOI, which always resolves to the latest version: [10.5281/zenodo.25354478](https://doi.org/10.5281/zenodo.25354478).
+Archived on Zenodo. The thesis cites release v1.0.4: [10.5281/zenodo.25519921](https://doi.org/10.5281/zenodo.25519921) (concept DOI of the releases from v1.0.4 on: [10.5281/zenodo.25519920](https://doi.org/10.5281/zenodo.25519920)). Releases v1.0.0 to v1.0.3 are under the concept DOI [10.5281/zenodo.25354478](https://doi.org/10.5281/zenodo.25354478).
 
 ## Licence
 
